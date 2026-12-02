@@ -107,7 +107,8 @@ SHA-256 (`DEMO_DONNEES_BRUTES`), puis contrôle avant de publier :
 fichier rejeté peut l'être après correction du connecteur. `demo veiller programmes` relève chaque lundi
 les programmes présidentiels listés dans `programmes/2027/suivis.toml` (empreinte, copie dans
 `$DEMO_DONNEES_BRUTES/programmes`, alerte par `DEMO_PING_PROGRAMMES` si un texte change) ;
-elle ne modifie jamais une fiche. Les révisions de l'INSEE
+elle ne modifie jamais une fiche. Un programme publié en pages web est suivi page par page,
+sur son texte lisible (le code de la page, qui change à chaque visite, est ignoré). Les révisions de l'INSEE
 remplacent les valeurs précédentes. `demo verifier` compare les chiffres servis aux
 valeurs du 1er janvier 2026 publiées par l'INSEE (France, Paris, Creuse, Nord, Mayotte) :
 après la révision annuelle de janvier, un écart sur ces valeurs provisoires est normal.

@@ -101,3 +101,23 @@ def test_commande_alerte_si_modifie(urls_db, election, tmp_path, monkeypatch):
     site.contenu = None
     assert cli.main(["veiller", "programmes"]) == 1
     assert envois == ["debut", "succes", "debut", "echec", "debut", "echec"]
+
+
+PAGE = """<!DOCTYPE html><html><head><style>p {{ color: red }}</style></head><body>
+<nav>Menu</nav><main class="chapitre"><h1>Chapitre 1</h1>
+<p>Nous   ferons
+ceci.</p><script>window.cle = '{jeton}';</script></main><footer>{pied}</footer></body></html>"""
+
+
+def test_page_web_empreinte_du_texte(tmp_path):
+    """Le code qui change à chaque visite ne change pas l'empreinte ; le texte, si."""
+    a, b, c = (tmp_path / n for n in ("a.html", "b.html", "c.html"))
+    a.write_text(PAGE.format(jeton="a1", pied="Lundi"), encoding="utf-8")
+    b.write_text(PAGE.format(jeton="b2", pied="Mardi"), encoding="utf-8")
+    c.write_text(PAGE.format(jeton="a1", pied="Lundi").replace("ceci", "cela"), encoding="utf-8")
+    assert veille_programmes.texte_lisible(a.read_text()) == "Chapitre 1 Nous ferons ceci."
+    assert veille_programmes.empreinte(a) == veille_programmes.empreinte(b)
+    assert veille_programmes.empreinte(a) != veille_programmes.empreinte(c)
+    pdf = tmp_path / "f.pdf"
+    pdf.write_bytes(b"%PDF-1.4 contenu")
+    assert veille_programmes.empreinte(pdf) == veille_programmes.telechargement.empreinte(pdf)
