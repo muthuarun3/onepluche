@@ -9,6 +9,29 @@
   arrivent au fil des publications des candidats.{% endif %}</p>
 <p><a class="detail" href="/programmes/comparer">Comparer les programmes sujet par sujet</a></p>
 
+{% if frise %}
+<figure class="frise">
+  <figcaption>Déclaration de candidature (losange) et publication des textes analysés (rond),
+    jusqu'au premier tour.</figcaption>
+  <div class="frise-axe" aria-hidden="true"><span></span>
+    <span class="frise-piste-axe">{% for a in frise.annees %}<span class="frise-annee" style="left: {{ a.position }}%">{{ a.annee }}</span>{% endfor %}<span class="frise-annee fin" style="left: 100%">1er tour</span></span>
+  </div>
+  <ul>
+    {% for l in frise.lignes %}{% set c = l.fiche.candidat %}
+    <li>
+      <a class="frise-nom" href="/programmes/{{ c.id }}">{{ c.nom_complet }}</a>
+      <span class="frise-piste">
+        {% for a in frise.annees %}<span class="frise-trait" style="left: {{ a.position }}%"></span>{% endfor %}
+        {% if frise.aujourdhui is not none %}<span class="frise-aujourdhui" style="left: {{ frise.aujourdhui }}%"></span>{% endif %}
+        {% for r in l.reperes %}<span class="frise-repere {{ r.type }}" style="left: {{ r.position }}%" title="{% if r.type == 'declaration' %}Candidature déclarée le {{ r.jour|date_fr }}{% else %}{{ r.titre }}, publié le {{ r.jour|date_fr }}{% endif %}"></span>{% endfor %}
+      </span>
+      <span class="visuellement-cache">Candidature déclarée le {{ c.declare_le|date_fr }}{% for r in l.reperes if r.type == 'texte' %} ; texte publié le {{ r.jour|date_fr }}{% endfor %}.</span>
+    </li>
+    {% endfor %}
+  </ul>
+</figure>
+{% endif %}
+
 {% if cartes %}
 <ul class="questions candidats">
   {% for c in cartes %}{% set f = c.fiche %}

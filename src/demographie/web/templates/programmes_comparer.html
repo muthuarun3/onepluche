@@ -7,6 +7,31 @@
 </nav>
 <h1>Comparer les programmes <span class="niveau">{{ sujet.libelle }}</span></h1>
 
+{% if matrice.fiches %}
+<details class="matrice-bloc" open>
+<summary>Vue d'ensemble : nombre de mesures par sujet et par candidat</summary>
+<div class="tableau-defilant">
+<table class="matrice">
+  <thead><tr><th scope="col">Sujet</th>
+    {% for f in matrice.fiches %}<th scope="col"><a href="/programmes/{{ f.candidat.id }}" title="{{ f.candidat.nom_complet }}">{{ f.candidat.nom }}</a></th>{% endfor %}</tr></thead>
+  <tbody>
+    {% for l in matrice.lignes %}
+    <tr{% if l.sujet.id == sujet.id %} class="choisi"{% endif %}>
+      <th scope="row"><a href="/programmes/comparer?sujet={{ l.sujet.id }}">{{ l.sujet.libelle }}</a></th>
+      {% for c in l.cases %}
+      <td style="--part: {{ c.part }}">{% if c.n %}<a href="/programmes/{{ c.fiche.candidat.id }}#{{ l.sujet.id }}" aria-label="{{ c.fiche.candidat.nom_complet }}, {{ l.sujet.libelle }} : {{ c.n }} mesure{{ 's' if c.n > 1 }}">{{ c.n }}</a>{% else %}<span class="muet" aria-label="pas de proposition">·</span>{% endif %}</td>
+      {% endfor %}
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="source">Plus la case est foncée, plus le texte compte de mesures sur ce sujet. Ce
+  nombre dépend de la longueur et du découpage de chaque texte, pas de l'importance que le
+  candidat donne au sujet.</p>
+</details>
+{% endif %}
+
 <nav class="onglets" aria-label="Sujets">
   {% for s in sujets %}
   <a href="/programmes/comparer?sujet={{ s.id }}"{% if s.id == sujet.id %} aria-current="page"{% endif %}>{{ s.libelle }}</a>
@@ -15,17 +40,18 @@
 
 {{ aujourdhui(sujet.indicateurs, indicateurs) }}
 
-{% for e in echelles %}
-<figure class="barres echelle">
+{% for e in echelles %}{% set d = e.droite %}
+<figure class="droite">
   <figcaption>{{ e.echelle.libelle }}{% if e.echelle.valeur_actuelle is not none %} (en vigueur : <a href="{{ e.echelle.source }}" rel="noopener">{{ e.echelle.valeur_actuelle|valeur_echelle(e.echelle.unite) }}</a>){% endif %}</figcaption>
+  <div class="droite-piste" aria-hidden="true">
+    {% if d.actuelle %}<span class="droite-point actuelle" style="left: {{ d.actuelle.position }}%"></span>{% endif %}
+    {% for p in d.points %}<span class="droite-point" style="left: {{ p.position }}%"><span class="droite-valeur">{{ p.valeur|valeur_echelle(e.echelle.unite) }}</span></span>{% endfor %}
+  </div>
   <ul>
-    {% for b in e.barres %}
-    <li>
-      <span class="barre-libelle">{{ b.libelle }}</span>
-      <span class="barre-piste"><span class="barre" style="width: {{ '%.1f'|format(b.largeur) }}%"></span></span>
-      <span class="barre-valeur">{{ b.valeur|valeur_echelle(e.echelle.unite) }}</span>
-    </li>
+    {% for p in d.points %}
+    <li><strong>{{ p.valeur|valeur_echelle(e.echelle.unite) }}</strong> : {{ p.noms|join(", ") }}</li>
     {% endfor %}
+    {% if d.actuelle %}<li><strong>{{ d.actuelle.valeur|valeur_echelle(e.echelle.unite) }}</strong> : en vigueur (cercle vide)</li>{% endif %}
   </ul>
 </figure>
 {% endfor %}

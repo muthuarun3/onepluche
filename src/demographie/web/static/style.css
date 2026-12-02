@@ -333,6 +333,56 @@ tr.total td { font-weight: 600; border-top: 1px solid var(--bordure); }
 .sondage { width: 100%; height: 9rem; }
 .sondage-fiche .sondage { height: 11rem; max-width: 36rem; }
 .avertissement { border-left: 3px solid var(--bordure); padding-left: .9rem; color: var(--texte-2); }
+.visuellement-cache { position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap; }
+.par-sujet li { grid-template-columns: minmax(0, 13rem) 1fr 8.5rem; }
+.par-sujet figcaption { margin-bottom: .5rem; }
+.matrice-bloc summary { cursor: pointer; color: var(--texte-2); margin: .5rem 0; }
+.matrice { border-collapse: collapse; font-variant-numeric: tabular-nums; margin: .5rem 0; }
+.matrice th, .matrice td { padding: .35rem .5rem; border-bottom: 1px solid var(--bordure);
+  text-align: center; }
+.matrice th[scope="row"] { text-align: left; font-weight: 400; white-space: nowrap; }
+.matrice thead th { font-size: .85rem; font-weight: 600; }
+.matrice td { min-width: 2.6rem;
+  background: color-mix(in oklab, var(--serie) calc(var(--part, 0) * 85%), transparent); }
+.matrice td a { display: block; color: var(--texte); text-decoration: none; font-weight: 600; }
+.droite { margin: 1rem 0; }
+.droite figcaption { color: var(--texte-2); font-size: .85rem; }
+.droite-piste { position: relative; height: 3.2rem; margin: 0 1.5rem;
+  border-bottom: 2px solid var(--bordure); }
+.droite-point { position: absolute; bottom: -.45rem; width: .8rem; height: .8rem;
+  margin-left: -.4rem; border-radius: 50%; background: var(--serie); }
+.droite-point.actuelle { background: var(--surface); border: 2px solid var(--serie); }
+.droite-valeur { position: absolute; bottom: 1.1rem; left: 50%; transform: translateX(-50%);
+  white-space: nowrap; font-size: .85rem; font-variant-numeric: tabular-nums; }
+.droite ul { margin: .9rem 0 0; padding-left: 1.1rem; font-size: .9rem; }
+.frise { margin: 1rem 0 1.5rem; }
+.frise figcaption { color: var(--texte-2); font-size: .85rem; margin-bottom: .5rem; }
+.frise ul { list-style: none; margin: 0; padding: 0; }
+.frise li, .frise-axe { display: grid; grid-template-columns: minmax(0, 11rem) 1fr;
+  align-items: center; gap: .5rem; min-height: 1.6rem; }
+.frise-piste-axe { position: relative; display: block; height: 1.2rem; }
+.frise-annee { position: absolute; font-size: .8rem; color: var(--texte-3);
+  transform: translateX(-50%); }
+.frise-annee.fin { transform: translateX(-100%); white-space: nowrap; }
+.matrice tr.choisi td {
+  background: color-mix(in oklab, var(--serie) calc(var(--part, 0) * 85%), transparent); }
+.matrice tr.choisi th { font-weight: 600; }
+@media (max-width: 40rem) {
+  .frise li, .frise-axe { grid-template-columns: minmax(0, 8rem) 1fr; }
+  .frise-annee.fin { display: none; }
+  .par-sujet li { grid-template-columns: minmax(0, 8.5rem) 1fr 5.5rem; }
+}
+.frise-nom { font-size: .9rem; }
+.frise-piste { position: relative; display: block; height: 1.2rem;
+  border-bottom: 1px solid var(--bordure); }
+.frise-trait { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--grille); }
+.frise-aujourdhui { position: absolute; top: -.2rem; bottom: -.2rem; width: 2px;
+  background: var(--texte-3); }
+.frise-repere { position: absolute; top: .3rem; width: .7rem; height: .7rem; margin-left: -.35rem;
+  background: var(--serie); border-radius: 50%; }
+.frise-repere.declaration { border-radius: 1px; transform: rotate(45deg);
+  background: var(--surface); border: 2px solid var(--serie); }
 @media (max-width: 40rem) {
   .comparaison thead { display: none; }
   .comparaison, .comparaison tbody, .comparaison tr, .comparaison th, .comparaison td {

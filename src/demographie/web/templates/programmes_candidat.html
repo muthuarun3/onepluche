@@ -36,12 +36,19 @@
 {% endif %}
 
 <nav class="sommaire" aria-label="Sujets">
-  <ul>
-    {% for g in groupes %}
-    <li><a href="#{{ g.sujet.id }}">{{ g.sujet.libelle }}</a> :
-      {% if g.en_vigueur %}{{ g.en_vigueur }} mesure{{ "s" if g.en_vigueur > 1 }}{% else %}<span class="muet">pas de proposition</span>{% endif %}</li>
-    {% endfor %}
-  </ul>
+  <figure class="barres par-sujet">
+    <figcaption>Mesures citées par sujet. Leur nombre dépend de la longueur et du découpage
+      du texte, pas de l'importance que le candidat donne au sujet.</figcaption>
+    <ul>
+      {% for g in groupes %}
+      <li>
+        <span class="barre-libelle">{% if g.en_vigueur %}<a href="#{{ g.sujet.id }}">{{ g.sujet.libelle }}</a>{% else %}{{ g.sujet.libelle }}{% endif %}</span>
+        <span class="barre-piste">{% if g.en_vigueur %}<span class="barre" style="width: {{ g.largeur }}%"></span>{% endif %}</span>
+        <span class="barre-valeur">{% if g.en_vigueur %}{{ g.en_vigueur }}{% else %}<span class="muet">pas de proposition</span>{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </figure>
 </nav>
 
 {% for g in groupes if g.blocs %}
