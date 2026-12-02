@@ -1,0 +1,371 @@
+# Fiche relue par Muthu avant publication (dossier de conception, étape 6).
+# Texte : livret « Économie : produire en France et récompenser le travail » de Debout la France
+# (5 pages, « Nos 30 mesures »), publié le 12 novembre 2026 d'après le suivi de Swipe Your
+# President sur data.gouv.fr (PDF créé le 12 novembre). Premier livret thématique : la fiche ne
+# couvre que l'économie et sera complétée à chaque nouveau texte. Les pages sont celles du PDF.
+# Les numéros des mesures, que la mise en page intercale parfois dans les phrases, sont retirés
+# des citations.
+#
+# Candidature annoncée le 8 mars 2025 lors d'un meeting à Yerres (Orange / 6Medias, 8 mars 2025) ;
+# officialisée de nouveau le 19 septembre 2026 à la Fête de la Liberté de Yerres (Entrevue,
+# 19 septembre 2026).
+#
+# Points non rangés faute de sujet dans la grille : propriété intellectuelle et contrefaçon
+# (p. 3), taxe antidumping et grand emprunt national (p. 5). Aucune mesure sur la santé ni sur
+# la sécurité dans ce livret.
+
+[candidat]
+id = "dupont-aignan-nicolas"
+prenom = "Nicolas"
+nom = "Dupont-Aignan"
+parti = "Debout la France"
+statut = "declare"
+declare_le = 2025-03-08
+
+[[versions]]
+id = "v1"
+titre = "Économie : produire en France et récompenser le travail"
+url = "https://www.dupontaignan.fr/wp-content/uploads/2026/11/Economie-2026_11-12_Livret.pdf"
+publie_le = 2026-11-12
+releve_le = 2026-12-02
+sha256 = "d2f09814c6557e9df8cd91e8f870c2c0c4cfd641ec6f3eca3a7e27c9ea6c6e09"
+
+[[mesures]]
+id = "pouvoir-achat-prix-electricite"
+sujet = "pouvoir-achat-impots"
+titre = "Prix de l’électricité divisé par 2 la première année, tarif réglementé à 10 centimes le kWh"
+citation = "Diviser par 2 le prix de l’électricité dès la première année en : ● Sortant du marché européen de fixation du prix de l’électricité. ● Rétablissant le monopole de production et de distribution d’EDF. ● Fixant un tarif réglementé national (un tarif de 10 centimes d’euro/kWh, soit 100 € le MWh, sera garanti contractuellement)."
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "pouvoir-achat-carburants"
+sujet = "pouvoir-achat-impots"
+titre = "Prix des carburants baissé de 40 centimes"
+citation = "Baisser de 40 centimes le prix des carburants (suppression des certificats d’économies d’énergie (CEE) : 17 centimes ; suppression de la TVA sur la taxe (4 milliards d’euros de coût) : 13 centimes ; plafonnement des marges des raffineurs : 10 centimes)."
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "pouvoir-achat-prix-gaz"
+sujet = "pouvoir-achat-impots"
+titre = "Prix du gaz réduit de 20 % et reprise des importations de gaz russe"
+citation = "Réduire de 20 % le prix du gaz en rétablissant un monopole public de distribution et en supprimant les CEE. Par ailleurs, nous réautoriserons les importations de gaz russe parce qu’il est bon marché (4 fois moins cher que le GNL américain)."
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "emploi-normes-divisees"
+sujet = "emploi-travail"
+titre = "Normes administratives divisées par 2, aucune taxe ni norme nouvelle pour les TPE et PME"
+citation = "Diviser par 2 l’ensemble des normes administratives qui entravent la bonne marche des entreprises et exaspèrent les Français (les ZFE seront supprimées, tout comme le seuil minimal de DPE pour louer un logement…) et zéro taxe et zéro norme supplémentaire pour les TPE/PME."
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "logement-dpe-location"
+sujet = "logement"
+titre = "Fin du seuil minimal de DPE pour louer un logement"
+citation = "les ZFE seront supprimées, tout comme le seuil minimal de DPE pour louer un logement"
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "emploi-impots-production"
+sujet = "emploi-travail"
+titre = "Baisse des impôts de production"
+citation = "Baisser les impôts de production (3,2 % du PIB, soit près du double de la médiane des pays européens et du quadruple de l’Allemagne, ce qui décourage nos entrepreneurs)"
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "emploi-fonds-relocalisation"
+sujet = "emploi-travail"
+titre = "Fonds d’investissement et de relocalisation de 4 milliards d’euros par an"
+citation = "Créer un grand fonds d’investissement et de relocalisation doté de 4 milliards d’euros par an et piloté par la Caisse des dépôts et consignations, qui favorisera l’investissement productif, la robotisation, l’emploi et la recherche dans les zones périphériques et rurales notamment."
+version = "v1"
+page = 3
+cout_annonce = { montant = 4_000_000_000, unite = "EUR_PAR_AN", version = "v1", page = 3 }
+
+[[mesures]]
+id = "emploi-credit-impot-production"
+sujet = "emploi-travail"
+titre = "Crédit d’impôt pour les entreprises qui réinvestissent leurs bénéfices en France"
+citation = "Accorder un crédit d’impôt production pour les entreprises qui réinvestissent leurs bénéfices sur le sol français."
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "emploi-etiquetage-origine"
+sujet = "emploi-travail"
+titre = "Étiquetage obligatoire du pays de fabrication des marchandises"
+citation = "Mettre en place un étiquetage obligatoire sur les marchandises pour indiquer précisément dans quel pays elles sont fabriquées et la part du « fabriqué en France »"
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "international-protectionnisme"
+sujet = "europe-international"
+titre = "Renégociation de tous les accords de libre-échange et droits de douane compensateurs"
+citation = "Déployer un protectionnisme intelligent et renégocier tous les accords de libre-échange à l’occasion de la sortie de l’UE. De façon générale, contrôler aux frontières les produits entrants afin de vérifier s’ils respectent les normes sanitaires, environnementales et sociales applicables sur le territoire français"
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "emploi-preference-marches-publics"
+sujet = "emploi-travail"
+titre = "Commande publique réservée aux entreprises qui produisent en France"
+citation = "Adopter un « BUY French ACT » à la manière des États-Unis : introduire une préférence nationale dans les marchés publics (à noter que le montant total de la commande publique est de 200 milliards d’euros chaque année). La commande publique sera réservée aux entreprises qui produisent le bien en question en France, sous réserve que son prix ne soit pas supérieur de 50 % au produit étranger."
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "emploi-controle-investissements-etrangers"
+sujet = "emploi-travail"
+titre = "Contrôle des rachats étrangers étendu à tous les secteurs"
+citation = "Élargir le décret « Montebourg » à tous les secteurs et établir un système d’actions préférentielles pour protéger nos entreprises stratégiques des prises de contrôle étrangères."
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "europe-travailleurs-detaches"
+sujet = "europe-international"
+titre = "Abrogation de la directive sur les travailleurs détachés"
+citation = "Abroger la directive dite « travailleurs détachés » qui légalise le travail low-cost et la concurrence déloyale des pays européens de l’Est et du Sud."
+version = "v1"
+page = 3
+
+[[mesures]]
+id = "retraites-capital-nouveau-ne"
+sujet = "retraites"
+titre = "Capital de 10 000 euros à la naissance, placé jusqu’à la retraite dans un fonds public"
+citation = "Doter chaque nouveau-né français d’un capital de 10 000 euros qui sera bloqué jusqu’à sa retraite et qui sera géré par un fonds public de capitalisation français, inspiré du modèle du fonds souverain norvégien."
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "retraites-capital-nouveau-ne-cout"
+sujet = "retraites"
+titre = "Coût annoncé du capital à la naissance : 6 milliards d’euros par an"
+citation = "Cette mesure coûtera environ 6 milliards d’euros par an à l’État."
+version = "v1"
+page = 4
+cout_annonce = { montant = 6_000_000_000, unite = "EUR_PAR_AN", version = "v1", page = 4 }
+
+[[mesures]]
+id = "pouvoir-achat-smic-1600"
+sujet = "pouvoir-achat-impots"
+titre = "SMIC à 1 600 euros net, hausse compensée par une baisse des cotisations salariales"
+citation = "Augmenter le SMIC à 1 600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises."
+version = "v1"
+page = 4
+echelle = { code = "SMIC_MENSUEL_NET", valeur = 1600 }
+
+[[mesures]]
+id = "pouvoir-achat-tva-zero"
+sujet = "pouvoir-achat-impots"
+titre = "TVA à zéro sur 50 produits de première nécessité, frais bancaires réduits"
+citation = "TVA à zéro sur une liste de 50 produits de première nécessité et réduire les frais bancaires, notamment les frais cachés."
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "retraites-reindexation"
+sujet = "retraites"
+titre = "Pensions de retraite et traitements des fonctionnaires indexés sur l’inflation"
+citation = "Réindexer les pensions de retraite et les traitements des fonctionnaires sur l’inflation, car l’État doit respecter son engagement vis-à-vis des Français qui ont cotisé toute leur vie professionnelle."
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "retraites-cumul-emploi-retraite"
+sujet = "retraites"
+titre = "Cumul emploi-retraite entre 62 et 67 ans"
+citation = "Rétablir la possibilité du cumul emploi retraite entre 62 et 67 ans."
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "emploi-exoneration-jeunes-chomeurs"
+sujet = "emploi-travail"
+titre = "Exonération de charges patronales pour le premier CDI d’un jeune et l’embauche d’un chômeur de longue durée"
+citation = "Exonérer de charges patronales : ● Le premier emploi en CDI d’un jeune de moins de 26 ans pendant trois mois ● Le CDI d’un chômeur de longue durée (5 ans) pour insérer les personnes en extrême difficulté sociale pendant deux ans"
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "emploi-heures-supplementaires"
+sujet = "emploi-travail"
+titre = "Heures supplémentaires défiscalisées dans la limite de 300 heures par an"
+citation = "Défiscaliser les heures supplémentaires : au-delà de 1 607 h/an pour un temps plein, chaque heure effectuée sera défiscalisée dans la limite de 300 heures/an."
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "impots-droits-succession"
+sujet = "pouvoir-achat-impots"
+titre = "Suppression des droits de succession sur la résidence principale"
+citation = "Supprimer les droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles, doubler les plafonds d’exonération des donations, exonérer de 90 % la valeur des titres d’une entreprise transmise (75 % actuellement)."
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "emploi-participation-salaries"
+sujet = "emploi-travail"
+titre = "Baisse de l’impôt sur les sociétés liée à l’actionnariat salarié"
+citation = "Lancer la « Participation gaullienne » des salariés, en synergie avec les entreprises : baisser le taux d’IS de 1 % pour 5 % d’actionnariat salarié supplémentaire, dans une limite de 10 points de baisse d’IS, et exonérer les sommes versées au titre de la participation du forfait social (coût : 1 milliard d’euros)."
+version = "v1"
+page = 4
+cout_annonce = { montant = 1_000_000_000, unite = "EUR", version = "v1", page = 4 }
+
+[[mesures]]
+id = "education-formation-jeunes"
+sujet = "education"
+titre = "Formation qualifiante avec emploi à la clé pour chaque jeune sans diplôme"
+citation = "Avoir zéro jeune sans formation d’avenir en proposant à chaque jeune sans diplôme une formation qualifiante intensive aux métiers manuels, aux métiers du numérique ou aux métiers des secteurs en demande, assortie d’un emploi à la clé dans les secteurs en pénurie de main-d’œuvre"
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "pouvoir-achat-livret-a"
+sujet = "pouvoir-achat-impots"
+titre = "Taux du Livret A supérieur à l’inflation"
+citation = "Garantir les revenus de l’épargne populaire en instaurant un taux supérieur à l’inflation pour le Livret A."
+version = "v1"
+page = 4
+
+[[mesures]]
+id = "europe-sortie-ue"
+sujet = "europe-international"
+titre = "Sortie de l’Union européenne"
+citation = "Sortir de l’UE et économiser ainsi les 15 milliards d’euros de notre solde contributeur."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "international-aides-ukraine"
+sujet = "europe-international"
+titre = "Fin des aides à l’Ukraine"
+citation = "Mettre fin aux aides à l’Ukraine (7 milliards d’euros par an en comptant les aides de la France et la quote-part des aides de l’UE dues par la France)."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "depenses-fraude-sociale"
+sujet = "depenses-dette"
+titre = "Lutte contre la fraude sociale, 20 milliards d’euros d’économies par an"
+citation = "S’attaquer à la fraude sociale avec les millions de cartes Vitale excédentaires et les retraites payées à des morts à l’étranger pour économiser 20 milliards d’euros par an."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "immigration-aides-sociales-ame"
+sujet = "immigration"
+titre = "Aides sociales non contributives après 5 ans de résidence, suppression de l’AME"
+citation = "Couper les pompes aspirantes migratoires et économiser 5 milliards d’euros par an (conditionner les aides sociales non contributives à 5 ans de résidence pour tout étranger, supprimer l’AME, lutter contre les fraudes aux mineurs isolés)."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "climat-aides-eolien-solaire"
+sujet = "climat-energie"
+titre = "Fin des aides de l’État à l’éolien et au solaire"
+citation = "Supprimer les aides de l’État à l’installations des éoliennes et des panneaux solaires en annulant le décret sur la PPE3 (10 milliards d’euros économisés)."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "depenses-economies-40-milliards"
+sujet = "depenses-dette"
+titre = "40 milliards d’euros d’économies par an sur la dépense publique au bout de 5 ans"
+citation = "Supprimer le millefeuille administratif et les agences d’État inutiles. Sur les 1 700 milliards d’euros formant la dépense publique, il est possible d’économiser 40 milliards par an au terme des 5 ans, soit un peu plus de 2 %."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "depenses-agences-etat"
+sujet = "depenses-dette"
+titre = "Suppression progressive d’agences de l’État, dont l’ADEME et les ARS"
+citation = "Supprimer progressivement des agences d’État : ADEME, ARS… qui coûtent 80 milliards d’euros par an avec des frais de structure, alors que leurs missions pourraient être reprises dans le cadre de leurs ministères de tutelle"
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "institutions-suppression-regions-cese"
+sujet = "institutions"
+titre = "Suppression des régions, d’intercommunalités et du CESE"
+citation = "Supprimer l’échelon régional, le mandat de conseiller régional, les intercommunalités inutiles, le Conseil économique, social et environnemental (CESE), tout en renforçant le pouvoir des maires et des conseils départementaux"
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "depenses-fraude-fiscale"
+sujet = "depenses-dette"
+titre = "Lutte contre la fraude fiscale à la TVA, 20 milliards d’euros de recettes visées"
+citation = "Renforcer le pôle financier de Bercy de lutte contre la fraude fiscale, principalement les carrousels sur la TVA, avec un objectif de 20 milliards d’euros de recettes supplémentaires."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "impots-multinationales"
+sujet = "pouvoir-achat-impots"
+titre = "Bénéfices des multinationales imposés selon le chiffre d’affaires réalisé en France"
+citation = "Imposant le bénéfice consolidé des multinationales au prorata du chiffre d’affaires réalisé dans le pays (recettes supplémentaires de 10 milliards d’euros au bout de 5 ans)."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "impots-donnees-personnelles"
+sujet = "pouvoir-achat-impots"
+titre = "Taxe sur l’exploitation des données personnelles"
+citation = "Créant une taxe sur l’exploitation des données personnelles (recettes supplémentaires de 5 milliards d’euros par an au terme de 5 ans)."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "depenses-emprunt-banque-de-france"
+sujet = "depenses-dette"
+titre = "Emprunt de l’État directement auprès de la Banque de France"
+citation = "Rapatrier le pouvoir monétaire, bancaire et financier en France (actuellement à Francfort et à la BCE) et réviser le fonctionnement des lois bancaires et financières (1973, 1984, traités de Maastricht et de Lisbonne de 1992 et 2008) pour permettre à l’État d’emprunter directement auprès de la Banque de France, redevenue autonome."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "emploi-commissariat-plan"
+sujet = "emploi-travail"
+titre = "Commissariat au Plan pour créer de nouvelles filières industrielles"
+citation = "Rebâtir un État stratège en réhabilitant un vrai commissariat au Plan pour créer de nouvelles filières industrielles (Robotique, informatique quantique, IA française, Canadairs français…) et faire de la France le paradis des chercheurs."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "education-recherche-3-pourcent"
+sujet = "education"
+titre = "Recherche portée à 3 % du PIB dès 2029"
+citation = "2,2 % de notre PIB est actuellement consacré à la recherche contre 3,2 % pour l’Allemagne. L’objectif sera de passer la barre des 3 % dès 2029."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "climat-nucleaire-epr2"
+sujet = "climat-energie"
+titre = "Construction accélérée des EPR2 et des petits réacteurs modulaires"
+citation = "Les programmes de construction des EPR2 et de déploiement des petits réacteurs modulaires français pour remplacer nos centrales en fin de vie seront accélérés."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "climat-barrages"
+sujet = "climat-energie"
+titre = "Barrages hydroélectriques rénovés et maintenus chez EDF"
+citation = "Les barrages hydroélectriques seront rénovés, leur puissance améliorée et ils resteront dans le giron d’EDF."
+version = "v1"
+page = 5
+
+[[mesures]]
+id = "climat-trains-hydrogene"
+sujet = "climat-energie"
+titre = "Trains diesel de la SNCF remplacés par des trains à hydrogène"
+citation = "Les trains diesel de la SNCF seront enfin remplacés par des trains Alstom à hydrogène pour développer progressivement toute la filière hydrogène (fabriqué à partir d’électricité) en France."
+version = "v1"
+page = 5
