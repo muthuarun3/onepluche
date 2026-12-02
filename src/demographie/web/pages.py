@@ -197,5 +197,6 @@ def page_sources(request: Request, conn: Connexion) -> HTMLResponse:
         "lignes": lignes,
         "statuts": STATUTS,
         "programmes": sources.releves_programmes(conn),
+        "sondages": sources.releves_sondages(conn),
     }
     return gabarits.TemplateResponse(request, "sources.html", contexte)

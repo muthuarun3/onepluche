@@ -17,3 +17,11 @@ def etat_imports(conn: psycopg.Connection) -> list[dict]:
 def releves_programmes(conn: psycopg.Connection) -> list[dict]:
     """Dernier relevé de chaque programme présidentiel suivi (veille du lundi)."""
     return conn.execute(charger_sql(_SQL, "programmes_releves")).fetchall()
+
+
+def releves_sondages(conn: psycopg.Connection) -> list[dict]:
+    """Dernier relevé des intentions de vote (vendredi), par élection."""
+    return conn.execute(
+        "SELECT election, url, releve_le, lignes, message, dernier_succes"
+        " FROM api.sondage_releve ORDER BY election"
+    ).fetchall()

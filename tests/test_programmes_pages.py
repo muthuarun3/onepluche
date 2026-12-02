@@ -113,7 +113,7 @@ def test_aucun_programme(urls_db, tmp_path, monkeypatch):
 
 def test_gabarits_neutres():
     fichiers = sorted(GABARITS.glob("*programmes*.html"))
-    assert len(fichiers) == 4
+    assert len(fichiers) == 5
     for fichier in fichiers:
         assert not programmes.mots_de_jugement(fichier.read_text(encoding="utf-8")), fichier.name
     for libelle in pages_programmes.STATUTS.values():

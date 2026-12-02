@@ -45,4 +45,27 @@
 </table>
 </div>
 {% endif %}
+{% if sondages %}
+<h2 class="titre-partie">Intentions de vote</h2>
+<p class="intro">Chaque vendredi, le relevé des sondages publié sur data.gouv.fr est téléchargé
+  et contrôlé ; il remplace le précédent s'il est complet et cohérent.</p>
+<div class="tableau-defilant">
+<table class="sources">
+  <thead><tr><th>Élection</th><th>Fichier</th><th>Dernier relevé</th><th>État</th></tr></thead>
+  <tbody>
+  {% for s in sondages %}
+    <tr>
+      <td>{{ s.election }}</td>
+      <td><a href="{{ s.url }}" rel="noopener">intentions de vote</a></td>
+      <td>{{ s.releve_le.strftime("%d/%m/%Y") }}</td>
+      <td>
+        {% if s.message %}<span class="etat etat-rejete">{{ s.message }}</span>{% if s.dernier_succes %} (données du {{ s.dernier_succes.strftime("%d/%m/%Y") }} conservées){% endif %}
+        {% else %}<span class="etat etat-publie">{{ s.lignes }} mesures</span>{% endif %}
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
 {% endblock %}

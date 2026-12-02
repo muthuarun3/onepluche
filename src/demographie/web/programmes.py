@@ -4,13 +4,14 @@ Dossier de conception, étape 8 : une seule couleur, des citations sourcées, au
 classement ni note. Les fiches viennent de `programmes/<élection>/` (donnees.programmes).
 """
 
+from datetime import date
 from typing import Annotated
 
 from fastapi import APIRouter, HTTPException, Query, Request, status
 from fastapi import Path as Chemin
 from fastapi.responses import HTMLResponse
 
-from demographie.donnees import programmes
+from demographie.donnees import programmes, sondages
 from demographie.web.pages import Connexion, _decimal_fr, gabarits
 from demographie.web.securite import chiffre
 
@@ -56,13 +57,22 @@ def montant(valeur: float, unite: str) -> str:
     return texte + (" par an" if unite == "EUR_PAR_AN" else "")
 
 
+def pourcentage(valeur) -> str:
+    """17.5 -> « 17,5 % » ; 13 -> « 13 % » ; 6.25 (médiane) -> « 6,25 % »."""
+    valeur = float(valeur)
+    chiffres = next((n for n in (0, 1) if round(valeur * 10**n, 6) == int(valeur * 10**n)), 2)
+    return f"{_decimal_fr(valeur, chiffres)} %"
+
+
 def valeur_echelle(valeur: float, unite: str) -> str:
     entier = valeur == int(valeur)
     nombre = _decimal_fr(valeur, 0 if entier else 1)
     return f"{nombre} %" if unite == "%" else f"{nombre} {unite}"
 
 
-gabarits.env.filters.update(date_fr=date_fr, montant=montant, valeur_echelle=valeur_echelle)
+gabarits.env.filters.update(
+    date_fr=date_fr, montant=montant, valeur_echelle=valeur_echelle, pourcentage=pourcentage
+)
 gabarits.env.globals["statuts_candidature"] = STATUTS
 
 
@@ -146,6 +156,57 @@ def comparer(
     return gabarits.TemplateResponse(request, "programmes_comparer.html", contexte)
 
 
+def _aujourdhui() -> date:
+    return date.today()
+
+
+def _sondages(conn, prog: programmes.Programmes) -> dict:
+    """Données des intentions de vote, vides pendant la réserve électorale."""
+    election = prog.grille.election
+    if sondages.en_reserve(_aujourdhui(), election.premier_tour):
+        return {"reserve": True, "personnes": [], "mesures": [], "fin": None, "releve": None}
+    liste, mesures, fin = sondages.personnes(sondages.lire(conn, election.id))
+    return {
+        "reserve": False,
+        "personnes": liste,
+        "mesures": mesures,
+        "fin": fin,
+        "releve": sondages.releve(conn, election.id),
+        "max": sondages.echelle_max(liste),
+    }
+
+
+def _graphique(personne: sondages.Personne, maximum: int) -> dict:
+    return {
+        "nom": personne.nom,
+        "points": personne.points,
+        "mediane": personne.mediane,
+        "max": maximum,
+    }
+
+
+@routeur.get("/programmes/sondages", response_class=HTMLResponse)
+def intentions_de_vote(request: Request, conn: Connexion) -> HTMLResponse:
+    prog = _election()
+    donnees = _sondages(conn, prog)
+    lignes = [] if donnees["reserve"] else sondages.lire(conn, prog.grille.election.id)
+    fiches = {
+        sondages.identifiant(f"{f.candidat.prenom} {f.candidat.nom}"): f.candidat.id
+        for f in prog.candidats
+    }
+    contexte = {
+        "election": prog.grille.election,
+        "donnees": donnees,
+        "graphiques": [
+            {"personne": p, "fiche": fiches.get(p.id), "graphique": _graphique(p, donnees["max"])}
+            for p in donnees["personnes"]
+        ],
+        "derniers": sondages.derniers_sondages(lignes),
+        "tours": sondages.tours(prog.grille.election.premier_tour),
+    }
+    return gabarits.TemplateResponse(request, "programmes_sondages.html", contexte)
+
+
 @routeur.get("/programmes/{candidat}", response_class=HTMLResponse)
 def fiche(
     request: Request,
@@ -168,7 +229,17 @@ def fiche(
         en_vigueur = sum(m.retiree_dans is None for m in mesures)
         groupes.append({"sujet": sujet, "blocs": blocs, "en_vigueur": en_vigueur})
     versions = sorted(lue.versions, key=lambda v: (v.publie_le, v.releve_le), reverse=True)
+    donnees = _sondages(conn, prog)
+    personne = sondages.pour_candidat(donnees["personnes"], lue.candidat.prenom, lue.candidat.nom)
     contexte = {
+        "sondage": None
+        if personne is None
+        else {
+            "personne": personne,
+            "graphique": _graphique(personne, donnees["max"]),
+            "mesures": donnees["mesures"],
+            "fin": donnees["fin"],
+        },
         "election": prog.grille.election,
         "fiche": lue,
         "versions": versions,

@@ -259,6 +259,28 @@ Les fiches elles-mêmes sont des fichiers du dépôt, pas des tables.
 Vue `api.programme_releve` : dernier relevé de chaque adresse et date du dernier changement
 (page « Sources »). Rôle import : lecture et ajout seulement, rien n'est effacé.
 
+### `ingest.sondage_releve` et `stat.sondage_intention` — intentions de vote (migration 049)
+
+Relevé du vendredi (`demo veiller sondages`) du fichier de Swipe Your President sur
+data.gouv.fr : une ligne par sondage, hypothèse de candidature et personne testée. Le journal
+`ingest.sondage_releve` (élection, adresse, date, `sha256` et `lignes` si réussi, `message`
+sinon) n'est jamais effacé ; un relevé réussi remplace toutes les lignes de l'élection dans
+`stat.sondage_intention`, un relevé refusé n'y touche pas.
+
+| Colonne de `stat.sondage_intention` | Type | Contrainte |
+| --- | --- | --- |
+| `election`, `enquete`, `personne` | text | clé primaire |
+| `releve_id` | integer | → `ingest.sondage_releve` |
+| `institut`, `commanditaire` | text | |
+| `terrain_debut`, `terrain_fin` | date | fin ≥ début |
+| `echantillon` | integer | > 0 |
+| `marge_erreur`, `hypothese` | text | telles que publiées, nulles si absentes |
+| `intention_pct` | numeric(4,1) | 0 à 100, en % des suffrages exprimés |
+| `notice_url` | text | `https://` |
+
+Vues `api.sondage_intention` et `api.sondage_releve` (dernier relevé et date du dernier
+succès). Rôle import : ajout au journal, ajout et suppression des intentions.
+
 Vue `api.rubrique` (migration 048) : code, libellé, chemin et ordre de chaque rubrique, pour
 que les pages « Programmes » relient un chiffre de contexte à l'appli de « Données » qui le
 présente.

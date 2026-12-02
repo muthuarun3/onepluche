@@ -151,6 +151,18 @@ fusion d'une PR relue par Muthu ; aucun modèle de langage, aucun mot de jugemen
   par version, empreinte du texte lisible de chaque page. Mis de
   côté : programme des Écologistes du 13/07/2026 (protection anti-robots). Mars 2027 : liste
   du Conseil constitutionnel (statuts, ordre officiel) ; avril 2027 : professions de foi.
+- [~] **P6. Intentions de vote** (demande de Muthu, 2/12/2026 ; la règle « pas de sondages »
+  du dossier est levée pour cette page) — migration 049, `demo veiller sondages` (minuteur
+  `demographie-sondages.timer`, vendredi 7 h 30) : relevé de Swipe Your President sur
+  data.gouv.fr, contrôlé puis remplacé en entier ; page `/programmes/sondages` (petits
+  graphiques d'une couleur, ordre alphabétique, médiane sur 45 jours calculée par On épluche,
+  notices, 12 derniers sondages) et graphique sur les fiches ; page fermée du vendredi au
+  dimanche de chaque tour. *Critère :* 3 151 mesures du relevé du 30/11/2026 importées,
+  18 personnes affichées, médiane de Jean-Luc Mélenchon 17,5 % au 17/11/2026 (identique à
+  Swipe Your President).
+- [ ] **P7. Plus de visuels** — barres « passages cités par sujet » sur chaque fiche ; tableau
+  sujets × candidats et droites des échelles communes sur « Comparer » ; frise des dates de
+  candidature et de publication sur `/programmes`.
 
 ### Commun aux applis 3 à 8
 
