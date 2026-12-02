@@ -146,10 +146,14 @@ fusion d'une PR relue par Muthu ; aucun modèle de langage, aucun mot de jugemen
   Jean-Luc Mélenchon (`melenchon-jean-luc.toml`, « L'Avenir en commun » en pages web, mesures clés) ;
   Raphaël Glucksmann (`glucksmann-raphael.toml`, première partie « Révolution écologique » du 9/11/2026) ;
   Nicolas Dupont-Aignan (`dupont-aignan-nicolas.toml`, livret « Économie » de Debout la France du 12/11/2026) ;
-  Édouard Philippe (`philippe-edouard.toml`, pages web du 18/11/2026, propositions mises en avant).
+  Édouard Philippe (`philippe-edouard.toml`, pages web du 18/11/2026, propositions mises en avant) ;
+  Antoine Mikolajczak (`mikolajczak-antoine.toml`, « L'essentiel » d'Équinoxe du 6/11/2026, non daté
+  dans le suivi de Swipe Your President, propositions des douze mesures phares).
   Veille des programmes publiés en pages web (choix de Muthu, 2/12/2026) : plusieurs adresses
   par version, empreinte du texte lisible de chaque page. Mis de
-  côté : programme des Écologistes du 13/07/2026 (protection anti-robots). Mars 2027 : liste
+  côté : programme des Écologistes du 13/07/2026 (protection anti-robots) ; programme de
+  Dominique de Villepin du 20/11/2026 (site de La France humaniste fermé aux téléchargements
+  automatiques, erreur 403, 2/12/2026). Mars 2027 : liste
   du Conseil constitutionnel (statuts, ordre officiel) ; avril 2027 : professions de foi.
 - [~] **P6. Intentions de vote** (demande de Muthu, 2/12/2026 ; la règle « pas de sondages »
   du dossier est levée pour cette page) — migration 049, `demo veiller sondages` (minuteur

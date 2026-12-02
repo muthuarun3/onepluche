@@ -1,0 +1,305 @@
+# Fiche relue par Muthu avant publication (dossier de conception, étape 6).
+# Texte : « Renouer avec notre avenir — L'essentiel », programme synthétique d'Équinoxe pour
+# l'élection présidentielle (52 pages). La page « Notre programme » du parti est datée du
+# 5 novembre 2026 ; le PDF a été créé le 6 novembre 2026, date retenue pour sa publication. Le
+# suivi de Swipe Your President sur data.gouv.fr ne donne pas de date. Les pages sont celles du
+# PDF (elles suivent la numérotation imprimée). Les mots coupés en fin de ligne sont recollés
+# (« ultra-transformés », « Nutri-Score », p. 44).
+#
+# Candidature : désigné par les adhérents d'Équinoxe au jugement majoritaire ; campagne lancée le
+# 27 juin 2026 à Saint-Père-sur-Loire (article du parti du 2 juillet 2026).
+#
+# Sélection : le programme compte « douze mesures phares » en trois priorités (page « Notre
+# programme ») ; la fiche reprend, pour chacune, les propositions que ce résumé met lui-même en
+# avant, citées dans le PDF. Le parti annonce un programme complet et un chiffrage sur cinq ans
+# « dans les prochains mois » ; la fiche sera complétée à leur publication.
+#
+# Points non rangés faute de sujet dans la grille : plan des pays de France à l'horizon 2040
+# (p. 16) ; lien social, tiers-lieux et habitats partagés (p. 46). Aucune mesure sur les
+# retraites, la sécurité, l'immigration ni la dette dans ce livret.
+
+[candidat]
+id = "mikolajczak-antoine"
+prenom = "Antoine"
+nom = "Mikolajczak"
+parti = "Équinoxe"
+statut = "declare"
+declare_le = 2026-06-27
+
+[[versions]]
+id = "v1"
+titre = "Renouer avec notre avenir — L'essentiel, programme synthétique pour l'élection présidentielle"
+url = "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf"
+publie_le = 2026-11-06
+releve_le = 2026-12-02
+sha256 = "2775b5ffa0eaf8764950ba0a4498ecf2dd6b80d2b978ff26dc77971bb07d7414"
+
+# --- Décider collectivement ----------------------------------------------------------------
+
+[[mesures]]
+id = "institutions-president-mandat-unique"
+sujet = "institutions"
+titre = "Président élu au jugement majoritaire pour un mandat unique de sept ans"
+citation = "Le président ou la présidente de la République se concentre sur son rôle de représentation et de garant du bon fonctionnement des institutions. Il ou elle est élu au jugement majoritaire, pour un mandat unique de sept ans."
+version = "v1"
+page = 14
+
+[[mesures]]
+id = "institutions-gouvernement-confiance"
+sujet = "institutions"
+titre = "Entrée en fonction du gouvernement soumise à un vote de confiance de l’Assemblée"
+citation = "Le gouvernement tire sa légitimité de la confiance de l’Assemblée nationale. Son entrée en fonction est conditionnée à un vote de confiance, sur la base d’un programme pré-publié."
+version = "v1"
+page = 14
+
+[[mesures]]
+id = "institutions-scrutin-mixte"
+sujet = "institutions"
+titre = "Députés élus au scrutin mixte, avec une part de proportionnelle nationale"
+citation = "Chaque électeur dispose de deux voix aux élections législatives : l’une pour choisir un député de sa circonscription, l’autre pour déterminer la représentation des forces politiques à l’échelle nationale. Une partie des sièges est ainsi attribuée à la proportionnelle à l’échelle nationale, l’autre partie selon les résultats en circonscription (redécoupée en pays)."
+version = "v1"
+page = 14
+
+[[mesures]]
+id = "institutions-vote-blanc"
+sujet = "institutions"
+titre = "Sièges de l’Assemblée attribués à des citoyens tirés au sort selon la part de votes blancs"
+citation = "Le vote blanc est reconnu et pris en compte dans la composition de l’Assemblée nationale : une part des sièges, correspondant à la proportion de votes blancs, est attribuée à des citoyennes et citoyens tirés au sort."
+version = "v1"
+page = 14
+
+[[mesures]]
+id = "institutions-senat-tire-au-sort"
+sujet = "institutions"
+titre = "Sénat tiré au sort parmi les élus locaux"
+citation = "Le Sénat est composé de représentants tirés au sort parmi les élus locaux, en respectant la parité entre les femmes et les hommes et une représentation équilibrée des territoires."
+version = "v1"
+page = 14
+
+[[mesures]]
+id = "institutions-350-pays"
+sujet = "institutions"
+titre = "350 pays de France à la place des départements"
+citation = "La décision publique est ramenée à la bonne échelle grâce à un échelon de proximité qui remplace les départements : les 350 pays de France. Pendant les trois premières années, l’Assise des territoires réunit citoyens, élus et experts pour dessiner ces pays sur les territoires historiques et les vrais bassins de vie"
+version = "v1"
+page = 16
+
+[[mesures]]
+id = "institutions-un-echelon-par-competence"
+sujet = "institutions"
+titre = "Un seul échelon responsable par compétence"
+citation = "En parallèle de l’Assise, un projet de loi clarifie et simplifie l’action publique locale, pour que tout Français et Française puisse nommer le responsable de chaque sujet. Chaque compétence dispose d’un seul échelon responsable du plan."
+version = "v1"
+page = 16
+
+[[mesures]]
+id = "pouvoir-achat-taxe-territoire"
+sujet = "pouvoir-achat-impots"
+titre = "Taxe Territoire unique et progressive à la place de la taxe d’habitation et de la taxe foncière"
+citation = "Une taxe Territoire, unique et progressive, remplace la taxe d’habitation et la taxe foncière ; chaque habitant contribue selon ses moyens et reçoit chaque année le relevé de ce qu’il a payé."
+version = "v1"
+page = 16
+
+[[mesures]]
+id = "institutions-limitation-mandats"
+sujet = "institutions"
+titre = "Deux mandats au plus pour une même fonction, sauf maires des petites communes"
+citation = "L’exercice des mandats électifs sera limité dans le temps, à deux mandats pour une même fonction, à l’exception des maires des petites communes."
+version = "v1"
+page = 20
+
+[[mesures]]
+id = "institutions-ineligibilite-definitive"
+sujet = "institutions"
+titre = "Inéligibilité définitive pour les atteintes graves à la probité"
+citation = "Les atteintes graves à la probité (détournement de fonds, corruption, prise illégale d’intérêts) commises par les personnes élues dans l’exercice de leurs fonctions seront lourdement sanctionnées, notamment par l’inéligibilité définitive, dans le respect des garanties constitutionnelles applicables."
+version = "v1"
+page = 20
+
+[[mesures]]
+id = "securite-justice-parquet-independant"
+sujet = "securite-justice"
+titre = "Magistrats du parquet indépendants du ministère de la Justice"
+citation = "Enfin, l’indépendance de la justice vis-à-vis du pouvoir exécutif sera renforcée, afin de garantir une application impartiale de la loi : les magistrats du parquet seront complètement indépendants du ministère de la Justice."
+version = "v1"
+page = 20
+
+[[mesures]]
+id = "institutions-codes-simplifies"
+sujet = "institutions"
+titre = "Codes juridiques simplifiés"
+citation = "Les différents codes juridiques sont simplifiés, en supprimant les dispositions inutiles, redondantes ou contradictoires et en clarifiant leur rédaction, tout en préservant leurs objectifs fondamentaux."
+version = "v1"
+page = 18
+
+[[mesures]]
+id = "pouvoir-achat-aides-sociales-organisme-unique"
+sujet = "pouvoir-achat-impots"
+titre = "Démarches préremplies et aides sociales gérées par un organisme unique"
+citation = "Les démarches administratives sont simplifiées pour faciliter l’accès aux droits et aux services publics, en étant pré-remplies à partir des informations déjà détenues par les administrations. La gestion des aides sociales est regroupée au sein d’un organisme unique, afin de faciliter leur attribution automatique à partir des informations disponibles"
+version = "v1"
+page = 18
+
+# --- Produire en France --------------------------------------------------------------------
+
+[[mesures]]
+id = "emploi-commande-publique-souverainete"
+sujet = "emploi-travail"
+titre = "Commande publique orientée vers la souveraineté et ouverte aux PME locales"
+citation = "La commande publique française et européenne privilégie la souveraineté, en particulier pour la défense, l’énergie et le numérique. Les PME locales accèdent plus facilement à la commande publique"
+version = "v1"
+page = 28
+
+[[mesures]]
+id = "emploi-aides-entreprises-conditions"
+sujet = "emploi-travail"
+titre = "Aides publiques aux entreprises sous conditions"
+citation = "L’octroi d’aides publiques aux entreprises est soumis à des conditions ex ante (absence de condamnations pour atteintes à l’environnement, fraude fiscale, activités en France, etc.) et ex post pour les aides ciblées (atteinte des objectifs de création d’emploi, maintien d’une activité, dépôt de brevet, etc.)."
+version = "v1"
+page = 28
+
+[[mesures]]
+id = "emploi-implantations-industrielles"
+sujet = "emploi-travail"
+titre = "Industries installées en coordination avec les élus, en priorité sur les friches"
+citation = "L’installation d’industries dans les territoires se fait en coordination avec les élus, en priorité sur les friches industrielles, permettant de favoriser l’acceptabilité sociale et limiter l’artificialisation."
+version = "v1"
+page = 28
+
+[[mesures]]
+id = "europe-clauses-de-sauvegarde"
+sujet = "europe-international"
+titre = "Clauses de sauvegarde pour l’accès au marché européen et prix minimum d’importation"
+citation = "Des clauses de sauvegarde sanitaires, sociales et environnementales fortes conditionnent l’accès au marché européen pour des biens et services qui respectent nos politiques environnementales et sociales, protégeant ainsi nos intérêts fondamentaux."
+version = "v1"
+page = 28
+
+[[mesures]]
+id = "climat-chambre-citoyenne"
+sujet = "climat-energie"
+titre = "Chambre citoyenne de 150 personnes tirées au sort pour l’écologie"
+citation = "Guidée par la science et des experts, cette assemblée de 150 citoyens et citoyennes tirés au sort définit des objectifs écologiques, élabore des orientations sectorielles et des recommandations concrètes pour la France."
+version = "v1"
+page = 30
+
+[[mesures]]
+id = "climat-chambre-citoyenne-veto"
+sujet = "institutions"
+titre = "Droit de veto de la Chambre citoyenne sur les lois contraires à ses orientations"
+citation = "Elle possède ainsi un droit de veto sur les lois votées, afin d’obliger le réexamen d’une loi contraire aux orientations indiquées par la Chambre. Ce veto ne peut être activé que lorsque la Chambre propose en retour un autre consensus sur le sujet bloqué."
+version = "v1"
+page = 30
+
+[[mesures]]
+id = "climat-taxe-carbone"
+sujet = "climat-energie"
+titre = "Taxe carbone sur les énergies fossiles, au moins 100 € la tonne en 2030"
+citation = "Le prix du carbone est progressivement ajusté pour suivre une trajectoire de réduction des émissions fixée démocratiquement, en visant a minima 100€/tCO2e à horizon 2030."
+version = "v1"
+page = 32
+
+[[mesures]]
+id = "pouvoir-achat-revenu-carbone"
+sujet = "pouvoir-achat-impots"
+titre = "80 % de la taxe carbone reversés aux ménages en revenu carbone mensuel"
+citation = "80% des bénéfices de cette taxe sont redistribués aux ménages sous forme d’un revenu carbone mensuel, indépendant de leurs propres émissions. Les ménages ruraux et les ménages modestes bénéficient d’un complément proportionnel de solidarité."
+version = "v1"
+page = 32
+
+[[mesures]]
+id = "climat-caisse-transition"
+sujet = "climat-energie"
+titre = "20 % de la taxe carbone pour une Caisse nationale de la transition énergétique"
+citation = "Les 20% restants servent à financer une Caisse Nationale de la Transition Énergétique qui facilite le financement des investissements nécessaires à la transition énergétique (rénovation thermique, électrification)."
+version = "v1"
+page = 32
+
+[[mesures]]
+id = "education-formations-secteurs-strategiques"
+sujet = "education"
+titre = "Capacités de formation démultipliées dans les secteurs vitaux ou stratégiques"
+citation = "Pour chaque secteur vital ou stratégique, les capacités de formation sont démultipliées."
+version = "v1"
+page = 34
+
+[[mesures]]
+id = "education-socle-transitions"
+sujet = "education"
+titre = "Socle commun de compétences pour les transitions"
+citation = "Un socle commun de compétences et connaissances nécessaires aux transitions est constitué (ex : économie circulaire, santé environnementale, coopération, éducation civique, utilisation éclairée de l’intelligence artificielle) en prolongeant France 2030 en un France 2050."
+version = "v1"
+page = 34
+
+# --- Vivre en bonne santé ------------------------------------------------------------------
+
+[[mesures]]
+id = "sante-defenseur-de-la-sante"
+sujet = "sante"
+titre = "Défenseur de la santé pouvant suspendre des projets"
+citation = "Un Défenseur de la santé est nommé pour assurer la prise en compte des enjeux de santé globale dans toutes les nouvelles lois. Il peut suspendre des projets s’il considère que leurs répercussions sanitaires, notamment en termes de pollution de l’eau, de l’air et des sols, n’ont pas été suffisamment évaluées ou sont trop importantes"
+version = "v1"
+page = 42
+
+[[mesures]]
+id = "sante-bilan-prevention"
+sujet = "sante"
+titre = "Bilan de prévention entièrement pris en charge"
+citation = "Il permet de faire un bilan de prévention entièrement pris en charge (entretien clinique, examen physique, rappel des vaccins et dépistages recommandés) à une fréquence qui varie selon l’âge et les facteurs de risque."
+version = "v1"
+page = 42
+
+[[mesures]]
+id = "sante-publicite-produits-transformes"
+sujet = "sante"
+titre = "Publicité interdite pour les produits trop gras, salés, sucrés ou ultra-transformés"
+citation = "La publicité pour les produits alimentaires trop gras, salés, sucrés et/ou ultra-transformés est interdite (sur la base des recommandations de l’Anses), au même titre que celle pour le tabac."
+version = "v1"
+page = 42
+
+[[mesures]]
+id = "sante-prix-minimum-alcool"
+sujet = "sante"
+titre = "Prix minimum de 0,5 euro pour 10 grammes d’alcool pur"
+citation = "Un prix minimum de 0,5 euro pour 10 grammes d’alcool pur est instauré et les marges des intermédiaires et distributeurs sont strictement encadrées."
+version = "v1"
+page = 42
+
+[[mesures]]
+id = "sante-securite-sociale-alimentation"
+sujet = "sante"
+titre = "Droit à l’alimentation durable dans la Constitution, expérimentations de sécurité sociale de l’alimentation poursuivies"
+citation = "L’alimentation durable devient un droit structurant, inscrit dans la Constitution et porté par une politique publique forte à l’échelle nationale comme territoriale. Les expérimentations territoriales de sécurité sociale de l’alimentation sont poursuivies."
+version = "v1"
+page = 44
+
+[[mesures]]
+id = "sante-taxe-sante-nutri-score"
+sujet = "sante"
+titre = "Taxe « santé » sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés, Nutri-Score obligatoire"
+citation = "Mise en place d’une taxe « santé » sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés, identifiés comme tels par le Nutri-Score, rendu obligatoire"
+version = "v1"
+page = 44
+
+[[mesures]]
+id = "sante-installation-medecins"
+sujet = "sante"
+titre = "Installations de médecins libéraux conditionnées aux besoins prioritaires"
+citation = "Dans chaque territoire, les installations de médecins libéraux sont conditionnées aux besoins prioritaires, établis à partir de la consultation des parties prenantes (citoyens, professionnels, élus, etc.)."
+version = "v1"
+page = 48
+
+[[mesures]]
+id = "sante-cesp-par-defaut"
+sujet = "sante"
+titre = "Contrat d’engagement de service public par défaut pour les étudiants en médecine"
+citation = "Le Contrat d’engagement de service public (CESP) est systématisé pour tous les étudiants en médecine, comme régime par défaut. Ceux (externes ou internes) qui le souhaitent peuvent le refuser ou l’arrêter en cours de formation."
+version = "v1"
+page = 48
+
+[[mesures]]
+id = "sante-structures-mobiles"
+sujet = "sante"
+titre = "Structures mobiles de soins triplées dans les zones sous-dotées"
+citation = "Les lieux de consultation flexibles sont multipliés dans les zones sous-dotées. Le nombre de structures mobiles, sur le modèle des médicobus, est triplé."
+version = "v1"
+page = 48
