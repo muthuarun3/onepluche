@@ -1,0 +1,223 @@
+# Fiche relue par Muthu avant publication (dossier de conception, étape 6).
+# Texte : « Révolution écologique, les premiers 100 jours pour sortir des énergies fossiles »
+# (première partie du programme, 24 pages), publié le 9 novembre 2026 sur le site de campagne
+# d'après le suivi de Swipe Your President sur data.gouv.fr (PDF créé le 9 novembre). Les
+# autres parties ne sont pas encore publiées : la fiche ne couvre que ce texte et sera
+# complétée à chaque nouvelle version.
+#
+# Candidature annoncée le 23 août 2026 au journal de 20 h de TF1, dans le cadre de la primaire
+# organisée avec le Parti socialiste ; désigné le 11 octobre 2026 candidat commun de Place
+# publique, du PS et de la GRS (candidatspresidentielles2027.fr ; Le Monde, 23 août 2026).
+#
+# Le texte porte sur le climat et l'énergie et sur leur financement. Points non rangés faute de
+# sujet dans la grille : installations de centres de données (p. 16). Aucune mesure sur les
+# retraites, la santé, le logement ni l'immigration dans cette première partie.
+
+[candidat]
+id = "glucksmann-raphael"
+prenom = "Raphaël"
+nom = "Glucksmann"
+parti = "Place publique"
+statut = "declare"
+declare_le = 2026-08-23
+
+[[versions]]
+id = "v1"
+titre = "Révolution écologique, les premiers 100 jours pour sortir des énergies fossiles (première partie)"
+url = "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"
+publie_le = 2026-11-09
+releve_le = 2026-12-02
+sha256 = "a54cc24b8819f2d8d41bbfa5d23e861e8cc7629801d805fe7632069ab096eae0"
+
+[[mesures]]
+id = "institutions-urgence-ecologique-constitution"
+sujet = "institutions"
+titre = "État d’urgence écologique ; la République déclarée « écologique » dans l’article 1 de la Constitution"
+citation = "Nous déclarerons l’état d’urgence écologique et nous l’inscrirons dans la Constitution : l’article 1 dit aujourd’hui que la France est une République indivisible, laïque, démocratique et sociale. Elle sera aussi écologique."
+version = "v1"
+page = 8
+
+[[mesures]]
+id = "depenses-200-milliards-investissement"
+sujet = "depenses-dette"
+titre = "200 milliards d’euros d’investissement public sur le quinquennat"
+citation = "Nous investirons, sur la durée du quinquennat, 200 milliards d’euros d’argent public. Ce montant est cohérent avec les études de référence sur les besoins d’investissements publics pour atteindre nos objectifs de réduction des émissions."
+version = "v1"
+page = 8
+cout_annonce = { montant = 200_000_000_000, unite = "EUR", version = "v1", page = 8 }
+
+[[mesures]]
+id = "depenses-stabilisation-dette-2032"
+sujet = "depenses-dette"
+titre = "Neutralité carbone en 2050 et stabilisation de la dette en 2032"
+citation = "Notre plan vise à permettre à la fois la neutralité carbone en 2050 et la stabilisation de la dette à l’horizon 2032. Notre ambition écologique va de pair avec notre sérieux budgétaire : nous financerons chacun de nos engagements."
+version = "v1"
+page = 8
+
+[[mesures]]
+id = "climat-loi-programmation-ecologique"
+sujet = "climat-energie"
+titre = "Loi de programmation écologique s’imposant aux lois de finances"
+citation = "Une loi de programmation écologique, sur le modèle de la loi de programmation militaire, qui s’impose chaque année aux lois de finances pour que l’écologie ne dépende plus des arbitrages d’une année sur l’autre."
+version = "v1"
+page = 19
+
+[[mesures]]
+id = "impots-contribution-hauts-patrimoines"
+sujet = "pouvoir-achat-impots"
+titre = "Contribution exceptionnelle d’une année sur les plus hauts patrimoines, 50 milliards d’euros"
+citation = "Cette contribution concernera une infime minorité de foyers, tout en haut de l’échelle des patrimoines, et rapportera 50 milliards d’euros."
+version = "v1"
+page = 9
+
+[[mesures]]
+id = "europe-taxe-superprofits"
+sujet = "europe-international"
+titre = "Taxe européenne sur les superprofits pétroliers et gaziers"
+citation = "Par ailleurs, nous défendrons la création d’une taxe sur les superprofits pétroliers et gaziers au niveau européen."
+version = "v1"
+page = 9
+
+[[mesures]]
+id = "impots-aerien"
+sujet = "pouvoir-achat-impots"
+titre = "Fin de l’exonération sur le carburant des vols intérieurs, hausse de la taxe sur les billets d’avion"
+citation = "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion."
+version = "v1"
+page = 9
+
+[[mesures]]
+id = "pouvoir-achat-livret-souverainete"
+sujet = "pouvoir-achat-impots"
+titre = "Plafond du livret A doublé, fusion avec le LDDS, rémunération à 2,5 %"
+citation = "Nous mobiliserons également l’épargne des Français : le plafond du livret A sera doublé et le livret fusionné avec le Livret de développement durable et solidaire pour devenir un Livret de souveraineté écologique et sociale, rémunéré à 2,5 %, afin de prêter aux collectivités à taux bas."
+version = "v1"
+page = 10
+
+[[mesures]]
+id = "europe-grand-emprunt"
+sujet = "europe-international"
+titre = "Grand emprunt européen pour la transition écologique"
+citation = "nous lancerons avec nos partenaires européens un grand emprunt pour le financement de la transition écologique au niveau européen."
+version = "v1"
+page = 10
+
+[[mesures]]
+id = "pouvoir-achat-cheque-energie"
+sujet = "pouvoir-achat-impots"
+titre = "Chèque énergie de 500 euros pour 6 millions de familles, 200 euros pour 10 millions"
+citation = "Chèque énergie : sans attendre, face à l’explosion des prix de l’énergie, nous verserons un chèque énergie de 500 euros pour six millions de familles, de 200 euros pour dix millions de familles des classes moyennes."
+version = "v1"
+page = 12
+
+[[mesures]]
+id = "climat-leasing-social"
+sujet = "climat-energie"
+titre = "Leasing social : 1 million de voitures électriques à 100 euros par mois sur 5 ans"
+citation = "Leasing social : 1 million de voitures électriques sur 5 ans, à 100€ par mois et sans apport, dont 100 000 mises tout de suite à la disposition des auxiliaires de vie et professionnels du soin en zone rurale."
+version = "v1"
+page = 13
+
+[[mesures]]
+id = "climat-pompes-a-chaleur"
+sujet = "climat-energie"
+titre = "1 million de pompes à chaleur à 1 euro par jour"
+citation = "Pompes à chaleur : 1 million de pompes à chaleur à 1 € par jour, réversibles avec climatisation quand c’est pertinent, en priorité pour les logements chauffés au fioul et au gaz ou les plus exposés aux fortes chaleurs."
+version = "v1"
+page = 13
+
+[[mesures]]
+id = "climat-transports-quotidien"
+sujet = "climat-energie"
+titre = "5 000 lignes de covoiturage d’ici 2035, pass mobilité à 1 euro par jour pour les moins de 25 ans"
+citation = "Transports du quotidien : 5 000 lignes de covoiturage d’ici 2035, avec un premier appel à projets dès les 100 premiers jours ; un Pass Mobilité Durable Jeunes à 1 euro par jour pour les jeunes de moins de 25 ans; des incitations au report modal vers le ferroviaire et les mobilités douces, y compris pour les marchandises."
+version = "v1"
+page = 13
+
+[[mesures]]
+id = "energie-renouvelables-doublement"
+sujet = "climat-energie"
+titre = "Au moins doubler les capacités d’énergie renouvelable d’ici 2035 par contrats avec les régions"
+citation = "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable."
+version = "v1"
+page = 15
+
+[[mesures]]
+id = "energie-nucleaire-existant"
+sujet = "climat-energie"
+titre = "Prolongation des réacteurs nucléaires existants ; contrôle de la sûreté redevenu indépendant"
+citation = "Nous prolongerons et sécuriserons les réacteurs nucléaires existants. Pour l’avenir du nucléaire en France, nous rendrons de nouveau indépendant le contrôle crucial de la sûreté et de la sécurité nucléaire."
+version = "v1"
+page = 15
+
+[[mesures]]
+id = "energie-rosatom"
+sujet = "climat-energie"
+titre = "Retrait d’EDF, Framatome et Orano des partenariats avec Rosatom"
+citation = "Nous engagerons le retrait d’EDF, de Framatome et d’Orano des partenariats avec Rosatom, l’opérateur nucléaire russe lié à Poutine."
+version = "v1"
+page = 15
+
+[[mesures]]
+id = "pouvoir-achat-prix-electricite"
+sujet = "pouvoir-achat-impots"
+titre = "Moratoire sur les taxes sur l’électricité, prix limité à l’inflation"
+citation = "Nous adopterons un moratoire sur les hausses de taxes sur l’électricité, et nous garantirons que son prix n’augmente pas plus vite que l’inflation."
+version = "v1"
+page = 16
+
+[[mesures]]
+id = "emploi-industrie-batteries"
+sujet = "emploi-travail"
+titre = "Production nationale de batteries et plan industriel adossé à la commande publique"
+citation = "Industrie : nous soutiendrons la production nationale de batteries et négocierons avec les constructeurs un plan de développement industriel adossé à la commande publique, pour structurer des filières françaises fortes dans la production de pompes à chaleur, la mobilité électrique, la décarbonation de l’industrie."
+version = "v1"
+page = 16
+
+[[mesures]]
+id = "international-commerce"
+sujet = "europe-international"
+titre = "Mécanisme d’ajustement carbone aux frontières renforcé, mesures miroirs, sortie du libre-échange"
+citation = "Commerce international : nous mettrons fin au dumping social, environnemental et sanitaire qui détruit nos entreprises, notre environnement et notre santé, en renforçant notamment le mécanisme d’ajustement carbone aux frontières (MACF) et le devoir de vigilance, en imposant des mesures miroirs dans les accords commerciaux et en sortant des logiques de libre-échange."
+version = "v1"
+page = 16
+
+[[mesures]]
+id = "climat-droit-fraicheur"
+sujet = "climat-energie"
+titre = "Plan national d’accès à la fraîcheur en été"
+citation = "Droit à la fraîcheur : nous lancerons, avec les collectivités, un plan national garantissant l’accès de toutes et tous à la fraîcheur en été, par des dispositifs d’ombrage urbain, des refuges climatiques et des toitures fraîches, mais aussi la gratuité des piscines et la location de climatiseurs d’urgence durant la canicule."
+version = "v1"
+page = 18
+
+[[mesures]]
+id = "education-renovation-ecoles"
+sujet = "education"
+titre = "Rénovation de 4 000 écoles primaires par an et de plus de 2 800 collèges et lycées"
+citation = "Écoles : nous viserons la rénovation de 4 000 écoles primaires chaque année et plus de 2800 collèges et lycées, pour garantir aux enfants des conditions dignes d’apprentissage, en commençant par ceux qui ont dû fermer cet été."
+version = "v1"
+page = 18
+
+[[mesures]]
+id = "emploi-travail-chaleur"
+sujet = "emploi-travail"
+titre = "Discussions avec les partenaires sociaux sur le travail par fortes chaleurs"
+citation = "Travail en sécurité : nous ouvrirons les discussions avec les partenaires sociaux pour adapter les conditions de travail aux chaleurs extrêmes."
+version = "v1"
+page = 18
+
+[[mesures]]
+id = "securite-securite-civile"
+sujet = "securite-justice"
+titre = "1 milliard d’euros pour la sécurité civile dès juin 2027 ; fonds d’indemnisation des sinistrés"
+citation = "Sécurité civile : nous préparerons notre pays à mieux faire face aux risques de canicules et d’incendies, en allouant 1 Md € d’investissement, dès juin 2027, à la sécurité civile. Nous adapterons les conditions d’indemnisation des sinistrés en créant un fonds d’indemnisation dédié permettant d’avancer le paiement des dommages aux sinistrés."
+version = "v1"
+page = 18
+
+[[mesures]]
+id = "depenses-etat-sobre"
+sujet = "depenses-dette"
+titre = "Flottes de l’État électriques, train plutôt qu’avion pour les ministres"
+citation = "Les flottes de véhicules des administrations de l’État passeront à l’électrique avec des conditions de commande publique privilégiant les véhicules fabriqués en France ou en Europe. Les ministres devront privilégier le train plutôt que l’avion pour leurs déplacements professionnels."
+version = "v1"
+page = 21
