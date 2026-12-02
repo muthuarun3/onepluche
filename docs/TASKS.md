@@ -160,9 +160,13 @@ fusion d'une PR relue par Muthu ; aucun modèle de langage, aucun mot de jugemen
   dimanche de chaque tour. *Critère :* 3 151 mesures du relevé du 30/11/2026 importées,
   18 personnes affichées, médiane de Jean-Luc Mélenchon 17,5 % au 17/11/2026 (identique à
   Swipe Your President).
-- [ ] **P7. Plus de visuels** — barres « passages cités par sujet » sur chaque fiche ; tableau
-  sujets × candidats et droites des échelles communes sur « Comparer » ; frise des dates de
-  candidature et de publication sur `/programmes`.
+- [~] **P7. Plus de visuels** (demande de Muthu, 2/12/2026) — barres « mesures citées par
+  sujet » à la place du sommaire de chaque fiche ; sur « Comparer », vue d'ensemble sujets ×
+  candidats (cases d'une seule couleur, plus foncées quand le texte compte plus de mesures) et
+  droites des échelles communes (un point par valeur, noms regroupés) à la place des barres ;
+  frise des déclarations et des publications sur `/programmes`. Sans JavaScript (HTML et CSS).
+  Rappel écrit sous chaque visuel : le nombre de mesures suit la longueur du texte, pas
+  l'importance du sujet.
 
 ### Commun aux applis 3 à 8
 

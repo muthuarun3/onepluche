@@ -40,6 +40,10 @@ def test_liste_des_candidats(client):
     assert texte.index("Camille Alpha") < texte.index("Dominique Bravo")
     assert "2 mesures sur\n        2 sujets (sur 12)" in texte
     assert "Candidature déclarée" in texte
+    # Frise : un losange par déclaration, un rond par version publiée, les années repérées.
+    assert texte.count('class="frise-repere declaration"') == 2
+    assert texte.count('class="frise-repere texte"') == 3
+    assert '<span class="frise-annee fin" style="left: 100%">1er tour</span>' in texte
     assert '<a href="/programmes" aria-current="page">Les candidats</a>' in texte
 
 
@@ -55,10 +59,14 @@ def test_fiche_candidat(client):
     assert "<del>Construction de 400 000 logements par an</del>" in texte
     assert "Retirée dans la version du 15 novembre 2026." in texte
     # Sommaire : « pas de proposition » déduit ; logement à 0 mesure en vigueur.
-    assert (
-        '<a href="#logement">Logement</a> :\n      <span class="muet">pas de proposition</span>'
-        in texte
+    assert re.search(
+        r'<span class="barre-libelle">Logement</span>.*?<span class="muet">pas de proposition',
+        texte,
+        re.S,
     )
+    # Barres par sujet : le plus grand nombre de mesures donne la barre pleine.
+    assert '<a href="#retraites">Retraites</a>' in texte and 'style="width: 100.0%"' in texte
+    assert "pas de l'importance que le candidat donne au sujet" in texte
     # Contexte chiffré : indicateur connu, sans valeur France dans la base de test.
     assert "Part des 60 ans et plus" in texte
     assert "pas de valeur pour la France entière" in texte
@@ -71,8 +79,16 @@ def test_fiche_candidat(client):
 def test_comparer(client):
     texte = client.get("/programmes/comparer?sujet=retraites").text
     assert "Âge légal de départ à la retraite" in texte
-    assert re.search(r"Camille Alpha</span>.*?63 ans", texte, re.S)
-    assert re.search(r"Dominique Bravo</span>.*?65 ans", texte, re.S)
+    assert "<strong>63 ans</strong> : Camille Alpha" in texte
+    assert "<strong>65 ans</strong> : Dominique Bravo" in texte
+    assert 'class="droite-point" style="left: ' in texte
+    # Vue d'ensemble : une ligne par sujet, une colonne par candidat, le sujet choisi marqué.
+    assert "Vue d'ensemble : nombre de mesures par sujet et par candidat" in texte
+    assert (
+        '<tr class="choisi">\n      <th scope="row"><a href="/programmes/comparer?sujet=retraites">'
+        in texte
+    )
+    assert 'href="/programmes/alpha-camille#retraites"' in texte
     assert '<a href="/programmes/comparer" aria-current="page">' in texte
     sante = client.get("/programmes/comparer?sujet=sante").text
     assert "Un centre de santé par canton" in sante

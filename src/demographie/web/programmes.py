@@ -76,6 +76,98 @@ gabarits.env.filters.update(
 gabarits.env.globals["statuts_candidature"] = STATUTS
 
 
+def frise(prog: programmes.Programmes, aujourdhui: date) -> dict | None:
+    """Frise des dates : déclaration de candidature et publication de chaque version, du
+    premier événement au premier tour. Positions en % de la largeur."""
+    fiches = prog.candidats
+    if not fiches:
+        return None
+    debut = min(f.candidat.declare_le or f.derniere_version.publie_le for f in fiches)
+    debut = date(debut.year, 1 if debut.month < 7 else 7, 1)
+    fin = prog.grille.election.premier_tour
+    duree = (fin - debut).days or 1
+
+    def position(jour: date) -> float:
+        return round(100 * min(max((jour - debut).days, 0), duree) / duree, 2)
+
+    lignes = []
+    for f in fiches:
+        c = f.candidat
+        reperes = []
+        if c.declare_le:
+            reperes.append(
+                {"type": "declaration", "jour": c.declare_le, "position": position(c.declare_le)}
+            )
+        for v in sorted(f.versions, key=lambda v: v.publie_le):
+            reperes.append(
+                {
+                    "type": "texte",
+                    "jour": v.publie_le,
+                    "position": position(v.publie_le),
+                    "titre": v.titre,
+                }  # fmt: skip
+            )
+        lignes.append({"fiche": f, "reperes": reperes})
+    annees = [
+        {"annee": a, "position": position(date(a, 1, 1))}
+        for a in range(debut.year + 1, fin.year + 1)
+    ]
+    return {
+        "lignes": lignes,
+        "annees": annees,
+        "debut": debut,
+        "fin": fin,
+        "aujourdhui": position(aujourdhui) if debut <= aujourdhui <= fin else None,
+    }
+
+
+def matrice(prog: programmes.Programmes) -> dict:
+    """Nombre de mesures en vigueur par sujet et par candidat en course."""
+    fiches = [f for f in prog.candidats if f.candidat.statut in ("declare", "officiel")]
+    comptes = {
+        s.id: [sum(m.sujet == s.id for m in f.mesures_en_vigueur) for f in fiches]
+        for s in prog.grille.sujets
+    }
+    plus_grand = max((n for ligne in comptes.values() for n in ligne), default=0) or 1
+    return {
+        "fiches": fiches,
+        "lignes": [
+            {
+                "sujet": s,
+                "cases": [
+                    {"n": n, "part": round(n / plus_grand, 2), "fiche": f}
+                    for n, f in zip(comptes[s.id], fiches, strict=True)
+                ],
+            }
+            for s in prog.grille.sujets
+        ],
+    }
+
+
+def droite(valeurs: list[tuple[str, float]], actuelle: float | None) -> dict:
+    """Position de chaque valeur sur une droite commune ; noms regroupés par valeur."""
+    tout = [v for _, v in valeurs] + ([actuelle] if actuelle is not None else [])
+    bas, haut = min(tout), max(tout)
+    marge = (haut - bas) * 0.08 or max(abs(haut) * 0.05, 1)
+    bas, haut = bas - marge, haut + marge
+
+    def position(v: float) -> float:
+        return round(100 * (v - bas) / (haut - bas), 2)
+
+    groupes: dict[float, list[str]] = {}
+    for nom, v in valeurs:
+        groupes.setdefault(v, []).append(nom)
+    return {
+        "points": [
+            {"valeur": v, "noms": sorted(noms), "position": position(v)}
+            for v, noms in sorted(groupes.items())
+        ],
+        "actuelle": None
+        if actuelle is None
+        else {"valeur": actuelle, "position": position(actuelle)},
+    }
+
+
 def _election() -> programmes.Programmes:
     return programmes.election()
 
@@ -104,6 +196,7 @@ def candidats(request: Request) -> HTMLResponse:
     en_course = [c for c in cartes if c["fiche"].candidat.statut in ("declare", "officiel")]
     contexte = {
         "election": prog.grille.election,
+        "frise": frise(prog, _aujourdhui()),
         "cartes": cartes,
         "en_course": len(en_course),
         "nb_sujets": nb_sujets,
@@ -132,23 +225,12 @@ def comparer(
         ]
         if not valeurs:
             continue
-        reperes = valeurs + (
-            [("En vigueur", echelle.valeur_actuelle)] if echelle.valeur_actuelle is not None else []
-        )
-        plus_grande = max(v for _, v in reperes) or 1
-        echelles.append(
-            {
-                "echelle": echelle,
-                "barres": [
-                    {"libelle": nom, "valeur": v, "largeur": 100 * v / plus_grande}
-                    for nom, v in reperes
-                ],
-            }
-        )
+        echelles.append({"echelle": echelle, "droite": droite(valeurs, echelle.valeur_actuelle)})
     contexte = {
         "election": prog.grille.election,
         "sujets": prog.grille.sujets,
         "sujet": choisi,
+        "matrice": matrice(prog),
         "lignes": lignes,
         "echelles": echelles,
         "indicateurs": _contexte(conn, set(choisi.indicateurs)),
@@ -231,6 +313,9 @@ def fiche(
     versions = sorted(lue.versions, key=lambda v: (v.publie_le, v.releve_le), reverse=True)
     donnees = _sondages(conn, prog)
     personne = sondages.pour_candidat(donnees["personnes"], lue.candidat.prenom, lue.candidat.nom)
+    plus_grand = max((g["en_vigueur"] for g in groupes), default=0) or 1
+    for g in groupes:
+        g["largeur"] = round(100 * g["en_vigueur"] / plus_grand, 1)
     contexte = {
         "sondage": None
         if personne is None
