@@ -1,0 +1,613 @@
+# Fiche relue par Muthu avant publication (dossier de conception, étape 6).
+# Texte : « L'Avenir en commun, le programme de la Nouvelle France » (La France insoumise),
+# publié le 6 novembre 2026 en pages web (une page par chapitre, pas de PDF), d'après le suivi
+# de Swipe Your President sur data.gouv.fr. Chaque mesure renvoie à sa page et à sa section
+# (ancre) ; l'empreinte de la version est celle du texte lisible de la table des matières, et
+# chaque chapitre est suivi par la veille.
+#
+# Candidature officialisée le 3 mai 2026 (La Libre Belgique, 3 mai 2026).
+#
+# Sélection : le livre compte environ 990 mesures. La fiche reprend les « mesures clés » que le
+# programme désigne lui-même (une par section, 107 en tout) quand elles relèvent d'un sujet de
+# la grille, plus la mesure chiffrée sur le logement (échelle commune). Le chapitre sur l'Union
+# européenne n'a pas de mesure clé. Mesures clés hors grille (36) : services publics de
+# proximité, outre-mer, pollutions, eau, forêt, biodiversité, conscription écologique, culture,
+# sport, alimentation, mer, espace, numérique et intelligence artificielle, libertés
+# individuelles, jeunesse, solitude, mémoire de l'esclavage, protection animale, déchets,
+# agriculture, Méditerranée, francophonie, privatisations, biens communs, économie sociale et
+# solidaire, pôle public bancaire, indicateurs de progrès.
+
+[candidat]
+id = "melenchon-jean-luc"
+prenom = "Jean-Luc"
+nom = "Mélenchon"
+parti = "La France insoumise"
+statut = "declare"
+declare_le = 2026-05-03
+
+[[versions]]
+id = "v1"
+titre = "L'Avenir en commun, le programme de la Nouvelle France"
+url = "https://melenchon2027.fr/programme/livre/"
+publie_le = 2026-11-06
+releve_le = 2026-12-02
+sha256 = "ab0df20905e8943352893a4ea4ed46cbde1488983217d1ac10ad3fe1a428b27e"
+
+[[mesures]]
+id = "institutions-ric"
+sujet = "institutions"
+titre = "Référendum d’initiative citoyenne : révocation des élus, loi, Constitution"
+citation = "Instaurer le référendum d’initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre1#une-republique-de-la-souverainete-populaire-permanente"
+
+[[mesures]]
+id = "institutions-constituante"
+sujet = "institutions"
+titre = "Assemblée constituante pour une 6e République"
+citation = "Convoquer une Constituante pour passer à la 6e République"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre1#reunir-une-assemblee-constituante-pour-passer-a-la-6e-republique"
+
+[[mesures]]
+id = "institutions-regime-parlementaire"
+sujet = "institutions"
+titre = "6e République à régime parlementaire"
+citation = "Passer à une 6e République, qui soit un régime parlementaire stable et d’intervention citoyenne"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre1#abolir-la-monarchie-presidentielle"
+
+[[mesures]]
+id = "institutions-separation-argent-etat"
+sujet = "institutions"
+titre = "Plan de séparation de l’argent et de l’État"
+citation = "Mettre en place un plan de séparation de l’argent et de l’État"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre1#balayer-l-oligarchie-abolir-les-privileges-de-la-caste"
+
+[[mesures]]
+id = "institutions-laicite"
+sujet = "institutions"
+titre = "Liberté de conscience et application stricte de la laïcité"
+citation = "Garantir la liberté de conscience et l’application stricte de la laïcité"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre1#une-republique-laique"
+
+[[mesures]]
+id = "institutions-concentration-medias"
+sujet = "institutions"
+titre = "Démantèlement des groupes de médias détenus par des milliardaires"
+citation = "Démanteler les empires médiatiques des milliardaires"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre1#la-revolution-citoyenne-dans-les-medias"
+
+[[mesures]]
+id = "securite-antiterrorisme"
+sujet = "securite-justice"
+titre = "Nouvelle stratégie antiterroriste"
+citation = "Élaborer une nouvelle stratégie antiterroriste"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre2#sortir-de-l-etat-d-urgence-permanent"
+
+[[mesures]]
+id = "securite-service-public-police"
+sujet = "securite-justice"
+titre = "Refondation du service public de la police"
+citation = "Refonder le service public de la police pour garantir le droit à la sûreté"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre2#refonder-une-police-republicaine"
+
+[[mesures]]
+id = "securite-police-proximite"
+sujet = "securite-justice"
+titre = "Police de proximité ; suppression des BAC et des BRAV-M"
+citation = "Rétablir la police de proximité comme pilier du service public et démanteler les brigades anticriminalité (BAC) ainsi que les brigades de répression des actions violentes motorisées (BRAV-M)"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre2#une-police-de-proximite-au-service-de-la-surete-des-citoyens"
+
+[[mesures]]
+id = "justice-politique-penale-parlement"
+sujet = "securite-justice"
+titre = "Débat et vote annuels du Parlement sur la politique pénale"
+citation = "Confier au Parlement l’orientation de la politique pénale du pays par un débat annuel sur un texte soumis au vote"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre2#une-politique-de-justice-efficace"
+
+[[mesures]]
+id = "justice-acces"
+sujet = "securite-justice"
+titre = "Aide juridictionnelle augmentée et tribunaux de proximité"
+citation = "Assurer un meilleur accès de toutes et tous à la justice en augmentant notamment l’aide juridictionnelle et en veillant au retour des tribunaux de proximité"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre2#la-justice-au-nom-du-peuple"
+
+[[mesures]]
+id = "institutions-communes"
+sujet = "institutions"
+titre = "Communes comme cellule de base de la démocratie locale"
+citation = "Redonner aux communes le rôle de cellule de base de la démocratie locale, permettre leur libre association"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre3#une-republique-affirmant-le-role-central-des-communes"
+
+[[mesures]]
+id = "institutions-eco-regions"
+sujet = "institutions"
+titre = "Éco-régions à la place des régions actuelles"
+citation = "Créer des éco-régions pour remplacer les régions actuelles, délimitées en cohérence avec les caractéristiques écologiques (bassins-­versants, façades maritimes, massifs montagneux, etc.) et chargées de mettre en œuvre la planification écologique et de protéger les communs (eau, air, sols)"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre3#l-organisation-de-l-etat-au-service-de-la-planification-ecologique"
+
+[[mesures]]
+id = "logement-zero-sans-abri"
+sujet = "logement"
+titre = "Droit à l’hébergement d’urgence et objectif « zéro sans-abri »"
+citation = "Faire appliquer le droit inconditionnel à un hébergement d’urgence de qualité et atteindre l’objectif de « zéro sans-abri » à l’issue du quinquennat"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre3#garantir-le-droit-au-logement"
+
+[[mesures]]
+id = "education-illettrisme"
+sujet = "education"
+titre = "Fin de l’illettrisme des jeunes et des adultes d’ici 2032"
+citation = "Éradiquer l’illettrisme pour les jeunes sortis du système scolaire et les adultes à l’horizon 2032"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#eradiquer-l-illettrisme-et-developper-l-alphabetisation"
+
+[[mesures]]
+id = "education-gratuite"
+sujet = "education"
+titre = "Gratuité de l’éducation publique : cantine, transport, manuels, fournitures"
+citation = "Assurer la gratuité réelle de l’éducation publique, y compris de la cantine, du transport, des activités périscolaires, des manuels et des fournitures"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#reconstruire-une-ecole-globale-pour-l-egalite-et-l-emancipation"
+
+[[mesures]]
+id = "education-salaires-enseignants"
+sujet = "education"
+titre = "Rattrapage du point d’indice depuis 2010 et revalorisation des grilles"
+citation = "Rattraper le gel du point d’indice depuis 2010 et revaloriser les grilles salariales en engageant une négociation avec les organisations syndicales"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#disposer-d-une-communaute-educative-complete-et-solide"
+
+[[mesures]]
+id = "education-voie-professionnelle"
+sujet = "education"
+titre = "Davantage de lycées professionnels et agricoles publics"
+citation = "Augmenter le nombre de classes et de lycées professionnels et agricoles publics"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#qualifier-tout-le-monde"
+
+[[mesures]]
+id = "education-recherche"
+sujet = "education"
+titre = "Hausse de l’investissement public dans la recherche"
+citation = "Rehausser le niveau d’investissement public dans la recherche"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#etre-une-grande-nation-scientifique"
+
+[[mesures]]
+id = "education-parcoursup"
+sujet = "education"
+titre = "Fin de Parcoursup, accès sans sélection à la formation choisie"
+citation = "Garantir à tous les bacheliers l’accès sans sélection à la formation de leur choix en démantelant le système Parcoursup et restaurer le droit à la poursuite d’études en master"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2#refonder-et-ouvrir-l-enseignement-superieur"
+
+[[mesures]]
+id = "sante-environnementale"
+sujet = "sante"
+titre = "Évaluation santé-environnement des projets et des lois"
+citation = "Intégrer la santé environnementale dans toutes les politiques publiques, notamment par une obligation d’évaluation santé-­environnement des projets d’infrastructure et des lois"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#s-organiser-pour-faire-face-aux-maladies-ecologiques"
+
+[[mesures]]
+id = "sante-pandemies-catastrophes"
+sujet = "sante"
+titre = "Épidémies reconnues comme catastrophes naturelles"
+citation = "Reconnaître les épidémies et pandémies au titre des catastrophes naturelles"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#se-preparer-a-l-ere-des-pandemies"
+
+[[mesures]]
+id = "sante-hopital-deserts-medicaux"
+sujet = "sante"
+titre = "Reconstruction de l’hôpital public et lutte contre les déserts médicaux"
+citation = "Reconstruire le service public hospitalier et actionner tous les leviers contre les déserts médicaux"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#faire-passer-la-sante-d-abord-et-reconstruire-les-etablissements-de-sante-publics-notamment-les-hopitaux"
+
+[[mesures]]
+id = "sante-mentale"
+sujet = "sante"
+titre = "Moyens des centres médico-psychologiques"
+citation = "Renforcer le maillage territorial et les moyens des centres médico-­psychologiques et des centres médico-psycho-pédagogiques"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#sante-mentale-rompre-avec-la-logique-neoliberale"
+
+[[mesures]]
+id = "sante-cannabis"
+sujet = "sante"
+titre = "Légalisation du cannabis sous monopole d’État"
+citation = "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente de cannabis à des fins médicales et récréatives dans des conditions permettant de lutter publiquement contre l’addiction"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4#addictions-et-drogues-pour-une-strategie-sanitaire"
+
+[[mesures]]
+id = "energie-eolien-en-mer"
+sujet = "climat-energie"
+titre = "Éolien en mer : au moins 45 gigawatts en 2050"
+citation = "Déployer l’éolien en mer, posé et flottant, pour atteindre au moins 45 gigawatts de puissance installée en 2050, ainsi que les énergies marines renouvelables (EMR), comme l’hydrolien ou l’énergie de la houle, dans le cadre du plan de bifurcation énergétique"
+version = "v1"
+ancre = "le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre5#etre-a-la-hauteur-de-la-responsabilite-maritime-francaise"
+
+[[mesures]]
+id = "pouvoir-achat-garantie-autonomie"
+sujet = "pouvoir-achat-impots"
+titre = "Revenu mensuel porté au seuil de pauvreté pour chaque personne"
+citation = "Créer une garantie d’autonomie, qui permettra que nul ne soit privé de sa dignité pour vivre : le revenu mensuel de chaque personne atteindra le seuil de pauvreté (1 337 euros pour une personne seule)"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#eradiquer-la-pauvrete"
+
+[[mesures]]
+id = "emploi-garantie-emploi"
+sujet = "emploi-travail"
+titre = "Garantie d’emploi pour les chômeurs de longue durée"
+citation = "Créer une garantie d’emploi : tout chômeur de longue durée pourra se voir proposer d’être embauché au moins au SMIC revalorisé dans un secteur d’urgence"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#etablir-la-garantie-d-emploi"
+
+[[mesures]]
+id = "emploi-quota-contrats-precaires"
+sujet = "emploi-travail"
+titre = "Quota maximal de contrats précaires : 10 % en PME, 5 % en grande entreprise"
+citation = "Instaurer un quota maximal de contrats précaires dans les entreprises : 10 % pour les petites et moyennes entreprises (PME), 5 % pour les grandes entreprises"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#un-emploi-stable-pour-chacun"
+
+[[mesures]]
+id = "emploi-temps-de-travail"
+sujet = "emploi-travail"
+titre = "Retour aux 35 heures, 32 heures dans certains métiers"
+citation = "Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures (en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières et 50 % au-delà), passer aux 32 heures dans les métiers pénibles ou de nuit et favoriser leur généralisation par la négociation collective"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi"
+
+[[mesures]]
+id = "emploi-assurance-chomage"
+sujet = "emploi-travail"
+titre = "Annulation des réformes de l’assurance chômage"
+citation = "Annuler les réformes Macron sur l’éligibilité et les méthodes de calcul du montant et de la durée de l’allocation, de sorte à indemniser les chômeurs en fonction de leurs derniers salaires, grâce à une assurance calculée à partir du premier jour de travail"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#retablir-une-assurance-chomage-protectrice"
+
+[[mesures]]
+id = "emploi-zero-mort-au-travail"
+sujet = "emploi-travail"
+titre = "Objectif de zéro mort au travail"
+citation = "Fixer un objectif de zéro mort au travail"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#en-finir-avec-la-souffrance-et-la-mort-au-travail"
+
+[[mesures]]
+id = "retraites-age-60-ans"
+sujet = "retraites"
+titre = "Retour de la retraite à 60 ans à taux plein pour 40 annuités"
+citation = "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans, puis abaisser l’âge de départ jusqu’à restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#garantir-une-retraite-digne"
+echelle = { code = "AGE_LEGAL_RETRAITE", valeur = 60 }
+
+[[mesures]]
+id = "sante-100-secu"
+sujet = "sante"
+titre = "Remboursement à 100 % des soins prescrits par la Sécurité sociale"
+citation = "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#construire-la-securite-sociale-integrale"
+
+[[mesures]]
+id = "emploi-securite-sociale-professionnelle"
+sujet = "emploi-travail"
+titre = "Droits à la formation, aux congés et à l’ancienneté attachés à la personne"
+citation = "Assurer la continuité des droits personnels (à la formation, aux congés, à l’ancienneté) hors du contrat de travail, et les transférer d’un contrat à l’autre"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre1#une-securite-sociale-professionnelle"
+
+[[mesures]]
+id = "justice-violences-sexuelles-enfants"
+sujet = "securite-justice"
+titre = "Plan contre les violences sexuelles faites aux enfants"
+citation = "Engager un plan de lutte contre le phénomène social massif des violences sexuelles faites aux enfants, fondé sur les préconisations de la Commission indépendante sur l’inceste et les violences sexuelles faites aux enfants (Ciivise)"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre2#proteger-les-enfants"
+
+[[mesures]]
+id = "sante-dependance"
+sujet = "sante"
+titre = "Service public de la dépendance pour les personnes âgées"
+citation = "Construire un service public de la dépendance pour les personnes âgées, qu’elles vivent à domicile ou non"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre2#faire-face-collectivement-a-la-perte-d-autonomie-individuelle"
+
+[[mesures]]
+id = "pouvoir-achat-aah"
+sujet = "pouvoir-achat-impots"
+titre = "Allocation aux adultes handicapés portée au niveau du SMIC"
+citation = "Assurer l’autonomie financière des personnes en situation de handicap en revalorisant l’allocation aux adultes handicapés (AAH) à hauteur du SMIC"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre2#lever-les-obstacles-a-l-autonomie-des-personnes-en-situation-de-handicap"
+
+[[mesures]]
+id = "securite-violences-lgbtiphobes"
+sujet = "securite-justice"
+titre = "Plan contre les violences à l’encontre des personnes LGBTI"
+citation = "Mettre en œuvre un plan d’éradication des violences à l’encontre des personnes LGBTI"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre2#lutter-contre-les-violences-lgbtiphobes"
+
+[[mesures]]
+id = "securite-racisme"
+sujet = "securite-justice"
+titre = "Plan contre le racisme, l’islamophobie et l’antisémitisme, budget d’un milliard"
+citation = "Mettre en œuvre un plan d’action pour analyser, prévenir et lutter contre l’islamophobie, l’antisémitisme et toutes les formes de racisme et y allouer le milliard de budget nécessaire"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre4#eradiquer-les-agressions-racistes"
+
+[[mesures]]
+id = "pouvoir-achat-familles-monoparentales"
+sujet = "pouvoir-achat-impots"
+titre = "Allocation de soutien familial revalorisée, pensions alimentaires défiscalisées"
+citation = "Garantir le droit de partir et lutter contre la précarité des mères isolées : déconjugaliser et revaloriser l’allocation de soutien familial (ASF), défiscaliser les pensions alimentaires, réduire les délais de la justice familiale"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre2#reconnaitre-toutes-les-familles"
+
+[[mesures]]
+id = "emploi-temps-partiel-contraint"
+sujet = "emploi-travail"
+titre = "Lutte contre le temps partiel contraint"
+citation = "Lutter contre le temps partiel contraint qui touche à 80 % des femmes"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre3#atteindre-l-egalite-salariale"
+
+[[mesures]]
+id = "justice-violences-sexistes"
+sujet = "securite-justice"
+titre = "Loi contre les violences sexistes et sexuelles, budget de 3 milliards"
+citation = "Adopter une loi de lutte contre les violences sexistes et sexuelles et allouer les 3 milliards de budget demandés par les associations"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre3#eradiquer-les-violences-sexistes-et-sexuelles"
+
+[[mesures]]
+id = "sante-ivg"
+sujet = "sante"
+titre = "Accès effectif à l’IVG et suppression de la double clause de conscience"
+citation = "Garantir l’égal accès et l’effectivité du droit à l’IVG, tout comme le choix de la méthode d’IVG, et supprimer la double clause de conscience des médecins"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre3#garantir-le-droit-des-femmes-a-disposer-librement-de-leur-corps"
+
+[[mesures]]
+id = "education-petite-enfance"
+sujet = "education"
+titre = "Service public de la petite enfance"
+citation = "Créer un véritable service public de la petite enfance"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre3#faire-le-service-public-de-la-petite-enfance"
+
+[[mesures]]
+id = "immigration-droit-du-sol"
+sujet = "immigration"
+titre = "Droit du sol intégral pour les enfants nés en France"
+citation = "Garantir le droit du sol intégral à tous les enfants nés en France, le rétablir sur l’ensemble du territoire national et faciliter l’accès à la nationalité française"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre4#faire-france-de-tout-bois"
+
+[[mesures]]
+id = "securite-recepisse-controle"
+sujet = "securite-justice"
+titre = "Récépissé de contrôle d’identité"
+citation = "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès, accompagné de dispositifs de formation, de contrôle et de sanctions"
+version = "v1"
+ancre = "mettre-en-securite-sociale/chapitre4#organiser-la-formation-des-fonctionnaires-au-contact-du-public-et-creer-un-brevet-obligatoire-pour-les-policiers"
+
+[[mesures]]
+id = "climat-regle-verte"
+sujet = "climat-energie"
+titre = "« Règle verte » inscrite dans la Constitution"
+citation = "Inscrire dans la Constitution le principe de la « règle verte », selon laquelle on ne prélève pas davantage sur la nature que ce qu’elle est en état de reconstituer"
+version = "v1"
+ancre = "pour-une-bifurcation-ecologique-et-sociale/chapitre1#la-bifurcation-ecologique-pour-une-societe-de-l-harmonie"
+
+[[mesures]]
+id = "emploi-relocalisation"
+sujet = "emploi-travail"
+titre = "Relocalisation des productions essentielles"
+citation = "Relocaliser les productions essentielles à la vie de notre pays"
+version = "v1"
+ancre = "pour-une-bifurcation-ecologique-et-sociale/chapitre2#reindustrialiser-et-relocaliser-pour-assurer-notre-independance"
+
+[[mesures]]
+id = "emploi-plan-investissements"
+sujet = "emploi-travail"
+titre = "Plan d’investissements écologiques et sociaux"
+citation = "Lancer un grand plan d’investissements écologiquement et socialement utiles"
+version = "v1"
+ancre = "pour-une-bifurcation-ecologique-et-sociale/chapitre2#investir-pour-lancer-la-bifurcation-de-notre-economie"
+
+[[mesures]]
+id = "emploi-antidumping"
+sujet = "emploi-travail"
+titre = "Mesures antidumping : sidérurgie, automobile, pharmacie"
+citation = "Adopter des mesures antidumping d’urgence sur les industries stratégiques : sidérurgie, automobile, pharmaceutique"
+version = "v1"
+ancre = "pour-une-bifurcation-ecologique-et-sociale/chapitre2#refuser-la-concurrence-generalisee"
+
+[[mesures]]
+id = "climat-adaptation-infrastructures"
+sujet = "climat-energie"
+titre = "Rénovation des infrastructures pour l’adaptation au changement climatique"
+citation = "Engager un plan global de rénovation de nos infrastructures pour les adapter au changement climatique"
+version = "v1"
+ancre = "pour-une-bifurcation-ecologique-et-sociale/chapitre3#planifier-l-adaptation-au-changement-climatique"
+
+[[mesures]]
+id = "climat-pole-public-transports"
+sujet = "climat-energie"
+titre = "Pôle public des transports et de la mobilité"
+citation = "Créer un pôle public des transports et de la mobilité"
+version = "v1"
+ancre = "pour-une-bifurcation-ecologique-et-sociale/chapitre3#developper-les-transports-publics-ecologiques-repenser-la-mobilite-individuelle"
+
+[[mesures]]
+id = "energie-100-renouvelables"
+sujet = "climat-energie"
+titre = "100 % d’énergies renouvelables, sobriété et efficacité"
+citation = "Planifier le passage à 100 % d’énergies renouvelables avec un double mot d’ordre : sobriété et efficacité énergétiques"
+version = "v1"
+ancre = "pour-une-bifurcation-ecologique-et-sociale/chapitre3#organiser-le-100-d-energies-renouvelables"
+
+[[mesures]]
+id = "climat-isolation-logements"
+sujet = "climat-energie"
+titre = "Isolation d’au moins 700 000 logements par an"
+citation = "Refaire l’isolation d’au moins 700 000 logements par an"
+version = "v1"
+ancre = "pour-une-bifurcation-ecologique-et-sociale/chapitre3#reussir-la-renovation-energetique"
+
+[[mesures]]
+id = "international-otan"
+sujet = "europe-international"
+titre = "Sortie du commandement intégré de l’OTAN, puis de l’organisation"
+citation = "Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre2#assumer-l-independance-de-la-france-dans-le-monde"
+
+[[mesures]]
+id = "international-defense"
+sujet = "europe-international"
+titre = "Défense : priorité à la recherche et à la production stratégiques"
+citation = "Donner la priorité à l’investissement dans les « encapacitants » stratégiques, refonder et restaurer toutes les capacités de recherche, de formation et de production stratégique dans les domaines des sauts technologiques pour pallier les dépendances militaires dans une trajectoire compatible avec la bifurcation écologique"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre2#construire-une-defense-souveraine-au-service-de-la-paix"
+
+[[mesures]]
+id = "international-onu"
+sujet = "europe-international"
+titre = "L’ONU comme seul organe légitime de sécurité collective"
+citation = "Réaffirmer que l’ONU est le seul organe légitime pour la sécurité collective"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre2#renforcer-l-onu-pour-faire-vivre-un-monde-ordonne"
+
+[[mesures]]
+id = "international-droit-international"
+sujet = "europe-international"
+titre = "Application des décisions de la CPI et de la CIJ"
+citation = "Appuyer le droit international et la justice internationale pour que les mandats d’arrêt émis par la Cour pénale internationale (CPI) ainsi que les mesures conservatoires décrétées par la Cour internationale de justice (CIJ) soient appliqués, et que tous les criminels de guerre soient jugés"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre2#agir-pour-le-respect-du-droit-international-contre-les-guerres"
+
+[[mesures]]
+id = "international-ecocide"
+sujet = "europe-international"
+titre = "Reconnaissance du crime d’écocide"
+citation = "Reconnaître le crime d’écocide"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre2#etendre-les-protections-du-droit-international-aux-biens-communs-planetaires"
+
+[[mesures]]
+id = "international-fmi-omc"
+sujet = "europe-international"
+titre = "Propositions de rupture au FMI, à la Banque mondiale et à l’OMC"
+citation = "Porter au sein du Fonds monétaire international (FMI), de la Banque mondiale et de l’Organisation mondiale du commerce (OMC) des propositions de rupture avec le néolibéralisme international, et réinvestir la Conférence des Nations unies sur le commerce et le développement (CNUCED)"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre3#refuser-le-libre-echange-instaurer-un-protectionnisme-ecologique-et-la-cooperation-economique-entre-les-etats"
+
+[[mesures]]
+id = "immigration-visas-carte-dix-ans"
+sujet = "immigration"
+titre = "Visas facilités, carte de séjour de dix ans comme titre de référence"
+citation = "Faciliter l’accès aux visas et instituer la carte de séjour de dix ans comme titre de séjour de référence"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre3#pour-une-politique-migratoire-humaniste-et-realiste"
+
+[[mesures]]
+id = "international-aide-developpement"
+sujet = "europe-international"
+titre = "Aide publique au développement à 0,7 % du revenu national brut"
+citation = "Consacrer 0,7 % du revenu national brut à une aide publique au développement débarrassée du carcan néolibéral"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre3#construire-des-cooperations-altermondialistes-et-internationalistes"
+
+[[mesures]]
+id = "international-afrique"
+sujet = "europe-international"
+titre = "Relation avec l’Afrique fondée sur la souveraineté des peuples"
+citation = "Bâtir une politique prenant en compte la réaffirmation de la souveraineté des peuples africains et les transformations profondes de ce continent"
+version = "v1"
+ancre = "un-monde-ordonne/chapitre3#construire-une-relation-avec-l-afrique-basee-sur-la-souverainete-des-peuples"
+
+[[mesures]]
+id = "emploi-reprise-cooperative"
+sujet = "emploi-travail"
+titre = "Droit de préemption des salariés pour reprendre leur entreprise en coopérative"
+citation = "Créer un droit de préemption pour permettre aux salariés de reprendre leur entreprise sous la forme d’une coopérative"
+version = "v1"
+ancre = "une-economie-au-service-des-besoins/chapitre1#reconnaitre-la-citoyennete-dans-l-entreprise-et-des-droits-nouveaux-pour-les-salaries"
+
+[[mesures]]
+id = "pouvoir-achat-blocage-prix"
+sujet = "pouvoir-achat-impots"
+titre = "Blocage des prix des produits de première nécessité"
+citation = "Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant) et interdire la « réduflation » (réduction des quantités pour le même prix)"
+version = "v1"
+ancre = "une-economie-au-service-des-besoins/chapitre2#creer-un-etat-d-urgence-sociale"
+
+[[mesures]]
+id = "impots-impot-revenu-14-tranches"
+sujet = "pouvoir-achat-impots"
+titre = "Impôt sur le revenu à 14 tranches"
+citation = "Rendre l’impôt sur le revenu plus progressif avec un barème à 14 tranches contre 5 aujourd’hui"
+version = "v1"
+ancre = "une-economie-au-service-des-besoins/chapitre2#faire-la-revolution-fiscale"
+
+[[mesures]]
+id = "pouvoir-achat-smic-1700"
+sujet = "pouvoir-achat-impots"
+titre = "SMIC à 1 700 euros net par mois, salaires indexés sur l’inflation"
+citation = "Porter immédiatement le SMIC mensuel à 1 700 euros net et indexer les salaires sur l’inflation dans le privé comme dans la fonction publique"
+version = "v1"
+ancre = "une-economie-au-service-des-besoins/chapitre2#augmenter-les-salaires"
+echelle = { code = "SMIC_MENSUEL_NET", valeur = 1700 }
+
+[[mesures]]
+id = "impots-taxe-transactions-financieres"
+sujet = "pouvoir-achat-impots"
+titre = "Taxe sur les transactions financières"
+citation = "Instaurer une taxe réelle sur les transactions financières"
+version = "v1"
+ancre = "une-economie-au-service-des-besoins/chapitre3#mettre-au-pas-la-finance"
+
+[[mesures]]
+id = "dette-bce"
+sujet = "depenses-dette"
+titre = "Rachat de dette publique par la BCE, modification des traités"
+citation = "Proposer la modification du traité de fonctionnement de l’Union européenne (TFUE) et du statut de la BCE pour lui permettre d’acheter de la dette publique sans passer par les banques privées en mettant notamment en place une autorisation de découvert des États auprès d’elle"
+version = "v1"
+ancre = "une-economie-au-service-des-besoins/chapitre3#refuser-le-chantage-definanciariser-la-dette-publique"
+
+[[mesures]]
+id = "emploi-retards-paiement"
+sujet = "emploi-travail"
+titre = "Sanctions des retards de paiement des grands groupes aux TPE-PME"
+citation = "Renforcer les sanctions pour les retards de paiement des grands groupes aux TPE-PME"
+version = "v1"
+ancre = "une-economie-au-service-des-besoins/chapitre3#un-nouveau-pacte-productif-pour-les-petites-entreprises"
+
+[[mesures]]
+id = "logement-200000-logements-publics"
+sujet = "logement"
+titre = "200 000 logements publics par an et 30 000 logements pour les jeunes pendant 5 ans"
+citation = "Produire 200 000 logements publics par an et 30 000 logements jeunes pendant 5 ans aux normes écologiques les plus ambitieuses"
+version = "v1"
+ancre = "fonder-la-6e-republique/chapitre3#garantir-le-droit-au-logement"
+echelle = { code = "LOGEMENTS_CONSTRUITS_AN", valeur = 200000 }
