@@ -144,7 +144,8 @@ fusion d'une PR relue par Muthu ; aucun modèle de langage, aucun mot de jugemen
   Florian Philippot (`philippot-florian.toml`, livret des Patriotes de septembre 2026) ;
   Clara Egger (`egger-clara.toml`, programme de Solution Démocratique du 5/11/2026) ;
   Jean-Luc Mélenchon (`melenchon-jean-luc.toml`, « L'Avenir en commun » en pages web, mesures clés) ;
-  Raphaël Glucksmann (`glucksmann-raphael.toml`, première partie « Révolution écologique » du 9/11/2026).
+  Raphaël Glucksmann (`glucksmann-raphael.toml`, première partie « Révolution écologique » du 9/11/2026) ;
+  Nicolas Dupont-Aignan (`dupont-aignan-nicolas.toml`, livret « Économie » de Debout la France du 12/11/2026).
   Veille des programmes publiés en pages web (choix de Muthu, 2/12/2026) : plusieurs adresses
   par version, empreinte du texte lisible de chaque page. Mis de
   côté : programme des Écologistes du 13/07/2026 (protection anti-robots). Mars 2027 : liste
