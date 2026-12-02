@@ -1,0 +1,790 @@
+# Fiche relue par Muthu avant publication (dossier de conception, étape 6).
+# Texte : le programme d'Édouard Philippe publié le 18 novembre 2026 en pages web (une page par
+# thématique, pas de PDF), d'après le suivi de Swipe Your President sur data.gouv.fr. Pages
+# mises à jour depuis : handicap et logement (20 novembre), santé (30 novembre) ; les citations
+# sont celles du texte relevé le 2 décembre. Chaque mesure renvoie à sa page et au bloc « Nos
+# propositions phares » ; l'empreinte de la version est celle du texte lisible du sommaire, et
+# chaque thématique est suivie par la veille.
+#
+# Candidature annoncée le 3 septembre 2024 dans un entretien au Point
+# (candidatspresidentielles2027.fr ; Toute l'Europe).
+#
+# Sélection : chaque page thématique ouvre sur les propositions que le programme met lui-même en
+# avant (113 en tout) ; la fiche reprend celles qui relèvent d'un sujet de la grille. Propositions
+# hors grille (16) : agriculture (surtransposition des normes, transmission des exploitations),
+# garde d'enfants, handicap (MDPH, accessibilité), numérique et intelligence artificielle (pacte
+# européen, calcul et centres de données, services publics, plan Horizon 2050, cyber), outre-mer
+# (octroi de mer, infrastructures), protection de l'enfance (inspection, plateformes, réseaux
+# sociaux). Le prêt à taux zéro à chaque naissance (page famille) figure une fois, sous logement.
+# Objectif général cité en tête de la page logement, non repris comme mesure : « construire
+# 4 millions de logements en dix ans ».
+
+[candidat]
+id = "philippe-edouard"
+prenom = "Édouard"
+nom = "Philippe"
+parti = "Horizons"
+statut = "declare"
+declare_le = 2024-09-03
+
+[[versions]]
+id = "v1"
+titre = "Le programme d'Édouard Philippe"
+url = "https://www.edouardphilippe.fr/programme/"
+publie_le = 2026-11-18
+releve_le = 2026-12-02
+sha256 = "043455cb46bd49f3a06fad996e9976dda843d720929e7106261940aa2bef958f"
+
+[[mesures]]
+id = "climat-fonds-adaptation"
+sujet = "climat-energie"
+titre = "Fonds d’adaptation au changement climatique de 2 milliards d’euros par an"
+citation = "Un fonds d’adaptation au changement climatique de 2 milliards d’euros par an."
+version = "v1"
+ancre = "adaptation-climatique#propositions-label"
+cout_annonce = { montant = 2_000_000_000, unite = "EUR_PAR_AN", version = "v1", ancre = "adaptation-climatique#propositions-label" }
+
+[[mesures]]
+id = "climat-stockage-eau"
+sujet = "climat-energie"
+titre = "Stockage et réutilisation de l’eau"
+citation = "Stocker davantage l’eau et mieux la réutiliser."
+version = "v1"
+ancre = "adaptation-climatique#propositions-label"
+
+[[mesures]]
+id = "depenses-regle-or-referendum"
+sujet = "depenses-dette"
+titre = "Règle d’or budgétaire inscrite dans la Constitution par référendum"
+citation = "Inscrire dans la Constitution une « règle d’or » budgétaire adoptée par référendum dès le début du quinquennat."
+version = "v1"
+ancre = "comptes-publics#propositions-label"
+
+[[mesures]]
+id = "depenses-deficit-2-5"
+sujet = "depenses-dette"
+titre = "Déficit sous 2,5 % du PIB en fin de quinquennat, près de 150 milliards d’euros d’économies"
+citation = "Ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, soit près de 150 milliards d’économies."
+version = "v1"
+ancre = "comptes-publics#propositions-label"
+
+[[mesures]]
+id = "impots-aucun-nouvel-impot"
+sujet = "pouvoir-achat-impots"
+titre = "Aucun nouvel impôt pendant cinq ans"
+citation = "Ne créer aucun nouvel impôt pendant cinq ans."
+version = "v1"
+ancre = "comptes-publics#propositions-label"
+
+[[mesures]]
+id = "depenses-agences-etat"
+sujet = "depenses-dette"
+titre = "Regroupement ou privatisation d’agences de l’État"
+citation = "Regrouper ou privatiser les agences de l’État qui font doublon."
+version = "v1"
+ancre = "comptes-publics#propositions-label"
+
+[[mesures]]
+id = "depenses-250000-postes"
+sujet = "depenses-dette"
+titre = "250 000 postes de fonctionnaires en moins sur le quinquennat"
+citation = "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau, grâce aux gains de productivité de l’IA."
+version = "v1"
+ancre = "comptes-publics#propositions-label"
+
+[[mesures]]
+id = "defense-loi-massification"
+sujet = "europe-international"
+titre = "Loi pour augmenter les effectifs, les réservistes, les munitions et les drones des armées"
+citation = "Une loi de massification de nos armées pour avoir plus de soldats, de réservistes, de munitions et de drones."
+version = "v1"
+ancre = "defense#propositions-label"
+
+[[mesures]]
+id = "defense-service-national"
+sujet = "europe-international"
+titre = "Service national obligatoire et universel, option militaire ou civile, 250 000 réservistes"
+citation = "Le rétablissement d’un service national obligatoire et universel, avec le choix entre une option militaire et plusieurs options civiles, et 250 000 réservistes."
+version = "v1"
+ancre = "defense#propositions-label"
+
+[[mesures]]
+id = "defense-armements-europeens"
+sujet = "europe-international"
+titre = "Au moins 1 % du PIB des pays de l’Union consacré à des armements fabriqués en Europe"
+citation = "Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays de l’Union européenne consacré à des équipements fabriqués en Europe, grâce à une vraie préférence européenne en matière d’armements."
+version = "v1"
+ancre = "defense#propositions-label"
+
+[[mesures]]
+id = "international-ukraine-otan"
+sujet = "europe-international"
+titre = "Soutien à l’Ukraine et à son entrée dans l’OTAN"
+citation = "Soutenir pleinement l’Ukraine, qui a vocation à intégrer l’OTAN."
+version = "v1"
+ancre = "defense#propositions-label"
+
+[[mesures]]
+id = "defense-dissuasion"
+sujet = "europe-international"
+titre = "Modernisation de la dissuasion nucléaire"
+citation = "Une dissuasion nucléaire modernisée."
+version = "v1"
+ancre = "defense#propositions-label"
+
+[[mesures]]
+id = "education-salaire-enseignants"
+sujet = "education"
+titre = "Salaire des enseignants augmenté de 20 % en moyenne sur le quinquennat"
+citation = "Augmenter de 20 % en moyenne le salaire des enseignants pendant le quinquennat."
+version = "v1"
+ancre = "ecole#propositions-label"
+
+[[mesures]]
+id = "education-ecole-autonome"
+sujet = "education"
+titre = "Statut d’école publique autonome pour les établissements volontaires"
+citation = "Créer un nouveau statut d’école publique autonome : chaque établissement volontaire sera libre d’adapter ses méthodes, ses horaires, l’organisation de ses classes et d’avancer la rentrée d’une à deux semaines pour les élèves qui en ont besoin."
+version = "v1"
+ancre = "ecole#propositions-label"
+
+[[mesures]]
+id = "education-soutien-scolaire"
+sujet = "education"
+titre = "Soutien scolaire ouvert à tous les élèves"
+citation = "Créer un soutien scolaire universel ouvert à tous les élèves."
+version = "v1"
+ancre = "ecole#propositions-label"
+
+[[mesures]]
+id = "education-taille-classes"
+sujet = "education"
+titre = "Classes moins nombreuses en maternelle et en primaire"
+citation = "Diminuer la taille des classes en maternelle et en primaire."
+version = "v1"
+ancre = "ecole#propositions-label"
+
+[[mesures]]
+id = "education-lire-maternelle"
+sujet = "education"
+titre = "Apprentissage de la lecture dès la maternelle, primaire centré sur lire, écrire, compter"
+citation = "Apprendre à lire dès la maternelle et concentrer l’école primaire sur lire, écrire, compter."
+version = "v1"
+ancre = "ecole#propositions-label"
+
+[[mesures]]
+id = "education-ecoles-normales"
+sujet = "education"
+titre = "Retour des écoles normales pour former les professeurs"
+citation = "Recréer des écoles normales pour former les professeurs. Les rendre plus exigeantes sur les savoirs fondamentaux et ouvrir les carrières à des professionnels venus de l’extérieur."
+version = "v1"
+ancre = "ecole#propositions-label"
+
+[[mesures]]
+id = "energie-nucleaire-renouvelables"
+sujet = "climat-energie"
+titre = "Relance du nucléaire et renouvelables là où elles sont efficaces"
+citation = "Relancer le nucléaire et développer les renouvelables là où elles sont efficaces."
+version = "v1"
+ancre = "energie#propositions-label"
+
+[[mesures]]
+id = "energie-electrification"
+sujet = "climat-energie"
+titre = "Électrification des usages pour sortir du pétrole et du gaz"
+citation = "Électrifier massivement nos usages pour sortir du pétrole et du gaz."
+version = "v1"
+ancre = "energie#propositions-label"
+
+[[mesures]]
+id = "climat-prix-carbone-frontieres"
+sujet = "climat-energie"
+titre = "Prix du carbone renforcé aux frontières européennes"
+citation = "Renforcer le prix du carbone aux frontières européennes. Protéger les industries qui décarbonent face aux concurrents qui ne le font pas."
+version = "v1"
+ancre = "energie#propositions-label"
+
+[[mesures]]
+id = "energie-geothermie-biomethane"
+sujet = "climat-energie"
+titre = "Plan pour la géothermie et le biométhane"
+citation = "Engager un plan Messmer des énergies de la Terre, géothermie et biométhane, avec les collectivités et les agriculteurs."
+version = "v1"
+ancre = "energie#propositions-label"
+
+[[mesures]]
+id = "climat-fret-ferroviaire"
+sujet = "climat-energie"
+titre = "Part du fret ferroviaire portée à 20 % en fin de quinquennat"
+citation = "Lancer un grand plan fret ferroviaire : porter sa part à 20 % à la fin du quinquennat, contre moins de 10 % aujourd’hui."
+version = "v1"
+ancre = "energie#propositions-label"
+
+[[mesures]]
+id = "energie-europe-bei"
+sujet = "climat-energie"
+titre = "Financement du nucléaire et des interconnexions par la Banque européenne d’investissement"
+citation = "Faire de l’Europe une puissance énergétique, avec la Banque européenne d’investissement pour financer le nucléaire et les interconnexions."
+version = "v1"
+ancre = "energie#propositions-label"
+
+[[mesures]]
+id = "emploi-impots-production-50-milliards"
+sujet = "emploi-travail"
+titre = "50 milliards d’euros d’impôts de production en moins contre 50 milliards d’aides en moins"
+citation = "Un pacte fiscal massif : 50 milliards d’euros d’impôts de production en moins contre 50 milliards d’euros d’aides en moins."
+version = "v1"
+ancre = "entreprises#propositions-label"
+
+[[mesures]]
+id = "emploi-pacte-stabilite-normes"
+sujet = "emploi-travail"
+titre = "Aucun nouvel impôt ni aucune nouvelle norme pendant le quinquennat, suppression de normes"
+citation = "La suppression de normes et un pacte de stabilité : aucun nouvel impôt ni aucune nouvelle norme pendant le quinquennat."
+version = "v1"
+ancre = "entreprises#propositions-label"
+
+[[mesures]]
+id = "emploi-livret-capital-france"
+sujet = "emploi-travail"
+titre = "« Livret capital France » et fonds de capitalisation pour financer les entreprises"
+citation = "Un « livret capital France » et des fonds de capitalisation pour diriger l’épargne vers nos entreprises."
+version = "v1"
+ancre = "entreprises#propositions-label"
+
+[[mesures]]
+id = "europe-marche-unique"
+sujet = "europe-international"
+titre = "Achèvement du marché unique européen"
+citation = "L’achèvement du marché unique européen."
+version = "v1"
+ancre = "entreprises#propositions-label"
+
+[[mesures]]
+id = "emploi-temps-travail-entreprises"
+sujet = "emploi-travail"
+titre = "Temps de travail fixé par les entreprises"
+citation = "La liberté des entreprises pour fixer leur temps de travail."
+version = "v1"
+ancre = "entreprises#propositions-label"
+
+[[mesures]]
+id = "europe-protection-marche-chine"
+sujet = "europe-international"
+titre = "Protection du marché européen face à la concurrence chinoise"
+citation = "La protection du marché européen face à la concurrence déloyale chinoise."
+version = "v1"
+ancre = "entreprises#propositions-label"
+
+[[mesures]]
+id = "pouvoir-achat-allocation-premier-enfant"
+sujet = "pouvoir-achat-impots"
+titre = "Allocation familiale de 350 euros par mois dès le premier enfant"
+citation = "Verser une allocation familiale de 350 € par mois dès le premier enfant."
+version = "v1"
+ancre = "famille#propositions-label"
+
+[[mesures]]
+id = "impots-ir-classes-moyennes-enfant"
+sujet = "pouvoir-achat-impots"
+titre = "Pas d’impôt sur le revenu pour les classes moyennes les trois premières années de l’enfant"
+citation = "Supprimer l’impôt sur le revenu des classes moyennes les trois premières années de l’enfant."
+version = "v1"
+ancre = "famille#propositions-label"
+
+[[mesures]]
+id = "emploi-temps-partiel-parental"
+sujet = "emploi-travail"
+titre = "Temps partiel parental payé 100 % pendant 2 mois"
+citation = "Un temps partiel parental : 80 % payés 100 % pendant 2 mois pour faciliter la reprise du travail."
+version = "v1"
+ancre = "famille#propositions-label"
+
+[[mesures]]
+id = "education-ecole-inclusive"
+sujet = "education"
+titre = "Accompagnement pour chaque enfant et adulte handicapé, loi sur l’école inclusive"
+citation = "Une solution d’accompagnement pour chaque enfant et chaque adulte, avec une loi sur l’école inclusive pour en finir avec les listes d’attente en IME."
+version = "v1"
+ancre = "handicap#propositions-label"
+
+[[mesures]]
+id = "sante-repit-aidants"
+sujet = "sante"
+titre = "15 jours de répit par an pour les proches aidants"
+citation = "Une garantie nationale pour les aidants : 15 jours de répit par an pour les proches aidants les plus mobilisés."
+version = "v1"
+ancre = "handicap#propositions-label"
+
+[[mesures]]
+id = "emploi-cumul-aah"
+sujet = "emploi-travail"
+titre = "Cumul de l’AAH et des revenus du travail pendant un an après une reprise d’emploi"
+citation = "Le cumul intégral de l’AAH et des revenus du travail pendant un an après la reprise d’un emploi."
+version = "v1"
+ancre = "handicap#propositions-label"
+
+[[mesures]]
+id = "logement-habitat-inclusif"
+sujet = "logement"
+titre = "100 000 places en habitat partagé et inclusif"
+citation = "100 000 places créées en habitat partagé et inclusif."
+version = "v1"
+ancre = "handicap#propositions-label"
+
+[[mesures]]
+id = "immigration-legale-divisee"
+sujet = "immigration"
+titre = "Immigration légale divisée par deux"
+citation = "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans."
+version = "v1"
+ancre = "immigration#propositions-label"
+
+[[mesures]]
+id = "immigration-quotas-travail"
+sujet = "immigration"
+titre = "Quotas pour l’immigration de travail"
+citation = "Des quotas pour choisir l’immigration de travail."
+version = "v1"
+ancre = "immigration#propositions-label"
+
+[[mesures]]
+id = "immigration-moratoire-regroupement"
+sujet = "immigration"
+titre = "Moratoire sur le regroupement familial"
+citation = "Un moratoire sur le regroupement familial."
+version = "v1"
+ancre = "immigration#propositions-label"
+
+[[mesures]]
+id = "immigration-centres-retour"
+sujet = "immigration"
+titre = "« Centres de retour » à l’étranger"
+citation = "L’utilisation de « centres de retour » à l’étranger pour éloigner effectivement ceux qui n’ont rien à faire en France."
+version = "v1"
+ancre = "immigration#propositions-label"
+
+[[mesures]]
+id = "immigration-accord-1968"
+sujet = "immigration"
+titre = "Dénonciation de l’accord franco-algérien de 1968"
+citation = "La dénonciation de l’accord franco-algérien de 1968."
+version = "v1"
+ancre = "immigration#propositions-label"
+
+[[mesures]]
+id = "immigration-double-peine"
+sujet = "immigration"
+titre = "Retour de la double peine pour les étrangers condamnés"
+citation = "Le retour de la double peine pour les étrangers délinquants."
+version = "v1"
+ancre = "immigration#propositions-label"
+
+[[mesures]]
+id = "immigration-nationalite"
+sujet = "immigration"
+titre = "Fin de toute acquisition automatique de la nationalité française"
+citation = "Renforcer l’intégration et faire que l’acquisition de la nationalité française ne soit plus jamais automatique."
+version = "v1"
+ancre = "immigration#propositions-label"
+
+[[mesures]]
+id = "emploi-droit-reconversion"
+sujet = "emploi-travail"
+titre = "« Droit à la reconversion » pour les métiers menacés"
+citation = "Un « droit à la reconversion » pour les métiers menacés."
+version = "v1"
+ancre = "intelligence-artificielle#propositions-label"
+
+[[mesures]]
+id = "education-100000-ingenieurs"
+sujet = "education"
+titre = "100 000 ingénieurs formés chaque année"
+citation = "100 000 ingénieurs formés chaque année."
+version = "v1"
+ancre = "intelligence-artificielle#propositions-label"
+
+[[mesures]]
+id = "justice-peines-planchers"
+sujet = "securite-justice"
+titre = "Rétablissement des peines planchers"
+citation = "Le rétablissement des peines planchers."
+version = "v1"
+ancre = "justice#propositions-label"
+
+[[mesures]]
+id = "justice-peines-courtes"
+sujet = "securite-justice"
+titre = "Peines de prison courtes dès la première infraction"
+citation = "Des peines de prison courtes, dès la première infraction."
+version = "v1"
+ancre = "justice#propositions-label"
+
+[[mesures]]
+id = "justice-juge-application-peines"
+sujet = "securite-justice"
+titre = "Suppression du juge d’application des peines"
+citation = "La suppression du juge d’application des peines : une peine prononcée sera une peine exécutée."
+version = "v1"
+ancre = "justice#propositions-label"
+
+[[mesures]]
+id = "justice-30000-places-prison"
+sujet = "securite-justice"
+titre = "30 000 places de prison pour les peines courtes"
+citation = "Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons."
+version = "v1"
+ancre = "justice#propositions-label"
+
+[[mesures]]
+id = "justice-juges-de-paix"
+sujet = "securite-justice"
+titre = "Retour des juges de paix"
+citation = "Le retour des juges de paix : une justice civile plus rapide et plus proche."
+version = "v1"
+ancre = "justice#propositions-label"
+
+[[mesures]]
+id = "justice-syndicats-magistrats"
+sujet = "securite-justice"
+titre = "Interdiction du syndicalisme chez les magistrats"
+citation = "Interdire aux magistrats de se syndiquer."
+version = "v1"
+ancre = "justice#propositions-label"
+
+[[mesures]]
+id = "justice-procedure-penale-ia"
+sujet = "securite-justice"
+titre = "Procédure pénale simplifiée, intelligence artificielle pour l’instruction"
+citation = "Simplifier massivement la procédure pénale et déployer l’intelligence artificielle pour accélérer l’instruction des dossiers."
+version = "v1"
+ancre = "justice#propositions-label"
+
+[[mesures]]
+id = "logement-frais-notaire-jeunes"
+sujet = "logement"
+titre = "Suppression des frais de notaire pour le premier achat des moins de 35 ans"
+citation = "Suppression des « frais de notaire » pour le premier achat des moins de 35 ans."
+version = "v1"
+ancre = "logement#propositions-label"
+
+[[mesures]]
+id = "logement-ptz-naissance"
+sujet = "logement"
+titre = "Prêt à taux zéro famille après une naissance"
+citation = "Création d’un prêt à taux zéro famille après une naissance."
+version = "v1"
+ancre = "logement#propositions-label"
+
+[[mesures]]
+id = "logement-moratoire-normes"
+sujet = "logement"
+titre = "Moratoire de cinq ans sur les normes de construction et d’habitation"
+citation = "Moratoire de cinq ans sur l’ensemble des normes relatives à la construction et à l’habitation des logements."
+version = "v1"
+ancre = "logement#propositions-label"
+
+[[mesures]]
+id = "logement-tva-maires"
+sujet = "logement"
+titre = "TVA sur les logements neufs affectée aux communes"
+citation = "Affectation aux maires de la TVA sur les logements neufs construits dans leur commune."
+version = "v1"
+ancre = "logement#propositions-label"
+
+[[mesures]]
+id = "logement-pfu-location"
+sujet = "logement"
+titre = "Prélèvement forfaitaire unique sur les revenus de la location longue durée"
+citation = "Mise en place du prélèvement forfaitaire unique sur les revenus de la location longue durée."
+version = "v1"
+ancre = "logement#propositions-label"
+
+[[mesures]]
+id = "logement-donations-premier-achat"
+sujet = "logement"
+titre = "Donations défiscalisées pour un premier achat des enfants et petits-enfants"
+citation = "Défiscalisation des donations aux enfants et petits-enfants pour un premier achat."
+version = "v1"
+ancre = "logement#propositions-label"
+
+[[mesures]]
+id = "immigration-mayotte-moratoire"
+sujet = "immigration"
+titre = "Moratoire sur l’immigration à Mayotte pendant le quinquennat"
+citation = "Un moratoire total sur l’immigration à Mayotte pendant tout le quinquennat, y compris pour l’immigration familiale."
+version = "v1"
+ancre = "outre-mer#propositions-label"
+
+[[mesures]]
+id = "immigration-asile-mayotte-guyane"
+sujet = "immigration"
+titre = "Suspension des nouvelles demandes d’asile à Mayotte et en Guyane"
+citation = "La suspension des nouvelles demandes d’asile à Mayotte et en Guyane pendant le quinquennat."
+version = "v1"
+ancre = "outre-mer#propositions-label"
+
+[[mesures]]
+id = "immigration-droit-sol-mayotte"
+sujet = "immigration"
+titre = "Suspension du droit du sol à Mayotte"
+citation = "La suspension totale du droit du sol à Mayotte pendant plusieurs années."
+version = "v1"
+ancre = "outre-mer#propositions-label"
+
+[[mesures]]
+id = "immigration-centre-retour-afrique-est"
+sujet = "immigration"
+titre = "Centre de retour en Afrique de l’Est pour Mayotte"
+citation = "Un centre de retour français en Afrique de l’Est pour éloigner les étrangers en situation irrégulière à Mayotte."
+version = "v1"
+ancre = "outre-mer#propositions-label"
+
+[[mesures]]
+id = "securite-narcotrafic-antilles"
+sujet = "securite-justice"
+titre = "Lutte contre le narcotrafic aux Antilles, présence en mer renforcée"
+citation = "Faire de la lutte contre le narcotrafic une priorité aux Antilles notamment avec une présence en mer renforcée."
+version = "v1"
+ancre = "outre-mer#propositions-label"
+
+[[mesures]]
+id = "justice-droit-de-savoir"
+sujet = "securite-justice"
+titre = "« Droit de savoir » des parents sur le passé des adultes proches de leur enfant"
+citation = "Un « droit de savoir » qui permet aux parents de vérifier le passé des adultes proches de leur enfant."
+version = "v1"
+ancre = "protection-de-l-enfance#propositions-label"
+
+[[mesures]]
+id = "justice-imprescriptibilite-mineurs"
+sujet = "securite-justice"
+titre = "Crimes sur mineurs imprescriptibles"
+citation = "Des crimes sur mineurs poursuivis sans limite de temps."
+version = "v1"
+ancre = "protection-de-l-enfance#propositions-label"
+
+[[mesures]]
+id = "justice-eloignement-adulte"
+sujet = "securite-justice"
+titre = "Éloignement immédiat de l’adulte visé par une plainte concernant un enfant"
+citation = "L’éloignement immédiat de l’adulte en cause dès qu’une plainte concerne un enfant."
+version = "v1"
+ancre = "protection-de-l-enfance#propositions-label"
+
+[[mesures]]
+id = "justice-verification-antecedents"
+sujet = "securite-justice"
+titre = "Vérification des antécédents de tous les encadrants d’enfants"
+citation = "La vérification des antécédents de tous ceux qui encadrent des enfants."
+version = "v1"
+ancre = "protection-de-l-enfance#propositions-label"
+
+[[mesures]]
+id = "retraites-age-65-ans"
+sujet = "retraites"
+titre = "Âge de départ porté à 65 ans et durée de cotisation à 45 ans en moins de dix ans"
+citation = "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans."
+version = "v1"
+ancre = "retraites#propositions-label"
+echelle = { code = "AGE_LEGAL_RETRAITE", valeur = 65 }
+
+[[mesures]]
+id = "retraites-departs-avant-65"
+sujet = "retraites"
+titre = "Un Français sur trois partant avant 65 ans, âge inchangé pour les personnes en mauvaise santé"
+citation = "Un Français sur trois pourra partir avant 65 ans, et l’âge ne bougera pas pour les personnes en mauvaise santé."
+version = "v1"
+ancre = "retraites#propositions-label"
+
+[[mesures]]
+id = "retraites-capitalisation"
+sujet = "retraites"
+titre = "Capitalisation collective pour tous les salariés et plan d’épargne retraite pour chacun"
+citation = "Généraliser la capitalisation collective à tous les salariés et ouvrir un plan d’épargne retraite à chaque Français."
+version = "v1"
+ancre = "retraites#propositions-label"
+
+[[mesures]]
+id = "retraites-gestion-partenaires-sociaux"
+sujet = "retraites"
+titre = "Gestion des retraites confiée aux partenaires sociaux après retour à l’équilibre"
+citation = "Confier la gestion du système de retraites aux partenaires sociaux une fois les retraites revenues à l’équilibre."
+version = "v1"
+ancre = "retraites#propositions-label"
+
+[[mesures]]
+id = "sante-assurance-maladie-equilibre"
+sujet = "sante"
+titre = "Assurance maladie à l’équilibre sans nouvel impôt"
+citation = "Investir plus pour la santé, remettre à l’équilibre l’Assurance maladie sans nouvel impôt."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-installation-medecins"
+sujet = "sante"
+titre = "Répartition des médecins négociée, régulation de l’installation en cas d’échec"
+citation = "Construire avec les médecins le nouveau modèle de leur répartition sur le territoire et ainsi diminuer les délais de RDV. Régulation de l’installation des médecins si la concertation échoue."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-semaine-solidarite"
+sujet = "sante"
+titre = "Une semaine par an de consultations ou de gardes en zone sous-dotée pour chaque médecin"
+citation = "D’ici là, une obligation de solidarité : chaque médecin consacrera au moins une semaine par an à des consultations ou à des gardes dans les zones qui manquent de soignants, près de son lieu d’exercice."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-equipe-soins-primaires"
+sujet = "sante"
+titre = "Une équipe de soins primaires pour chaque Français"
+citation = "Une équipe de soins primaires pluriprofessionnelle pour chaque Français. La reconnaissance des compétences de chaque profession de santé."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-14000-medecins"
+sujet = "sante"
+titre = "14 000 médecins formés par an, 20 000 assistants médicaux, 10 000 infirmiers en pratique avancée"
+citation = "14 000 médecins formés par an pendant le quinquennat, 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée recrutés."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-vaccinations"
+sujet = "sante"
+titre = "Vaccinations obligatoires contre la grippe pour soignants et résidents d’Ehpad, et contre les papillomavirus"
+citation = "De nouvelles vaccinations obligatoires : contre la grippe pour les soignants et les résidents d’Ehpad, contre les papillomavirus pour les filles comme pour les garçons pour éradiquer le cancer du col de l’utérus."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-bilan-mental-ecole"
+sujet = "sante"
+titre = "Bilan de santé mentale à l’école à six et douze ans"
+citation = "Un bilan de santé mentale à l’école pour chaque enfant, à six et à douze ans."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-hopital-libre"
+sujet = "sante"
+titre = "Hôpital plus libre dans ses recrutements et son fonctionnement"
+citation = "Un hôpital plus libre dans ses recrutements et son fonctionnement."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-transparence-resultats"
+sujet = "sante"
+titre = "Publication des résultats et de la qualité des soins de chaque hôpital et clinique"
+citation = "Transparence totale sur les résultats et la qualité des soins de chaque hôpital et clinique."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "sante-assistant-ia"
+sujet = "sante"
+titre = "Assistant médical personnel fondé sur l’intelligence artificielle, gratuit et hébergé en France"
+citation = "Un assistant médical personnel fondé sur l’intelligence artificielle pour chaque Français, gratuit, souverain et hébergé en France."
+version = "v1"
+ancre = "sante#propositions-label"
+
+[[mesures]]
+id = "securite-urgence-narco"
+sujet = "securite-justice"
+titre = "« État d’urgence narco » dans les zones les plus touchées par le narcotrafic"
+citation = "Un « état d’urgence narco » qui donne des moyens exceptionnels dans les zones les plus touchées par le narcotrafic."
+version = "v1"
+ancre = "securite#propositions-label"
+
+[[mesures]]
+id = "securite-videoprotection-ia"
+sujet = "securite-justice"
+titre = "Vidéoprotection avec intelligence artificielle"
+citation = "L’utilisation de la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels."
+version = "v1"
+ancre = "securite#propositions-label"
+
+[[mesures]]
+id = "securite-saisie-argent-trafiquants"
+sujet = "securite-justice"
+titre = "Saisie de l’argent des trafiquants, amendes plus fortes pour les consommateurs"
+citation = "La saisie de l’argent des trafiquants et des amendes plus fortes pour les consommateurs."
+version = "v1"
+ancre = "securite#propositions-label"
+
+[[mesures]]
+id = "securite-pouvoir-maires"
+sujet = "securite-justice"
+titre = "Pouvoir de sanction des maires renforcé contre les incivilités"
+citation = "Un pouvoir de sanction renforcé pour les maires contre les incivilités du quotidien."
+version = "v1"
+ancre = "securite#propositions-label"
+
+[[mesures]]
+id = "securite-amendes-aides-sociales"
+sujet = "securite-justice"
+titre = "Amendes impayées prélevées sur les aides sociales"
+citation = "Le prélèvement des amendes impayées sur les aides sociales."
+version = "v1"
+ancre = "securite#propositions-label"
+
+[[mesures]]
+id = "securite-suspension-rsa"
+sujet = "securite-justice"
+titre = "Suspension automatique du RSA pour les délinquants condamnés"
+citation = "Suspendre automatiquement le RSA pour les délinquants condamnés."
+version = "v1"
+ancre = "securite#propositions-label"
+
+[[mesures]]
+id = "securite-prevention-casseurs"
+sujet = "securite-justice"
+titre = "Mesures de prévention antiterroristes appliquées aux casseurs"
+citation = "Utiliser contre les casseurs les mêmes mesures de prévention que contre le terrorisme."
+version = "v1"
+ancre = "securite#propositions-label"
+
+[[mesures]]
+id = "pouvoir-achat-salaire-net"
+sujet = "pouvoir-achat-impots"
+titre = "Salaire net augmenté grâce à une partie des économies sur la dépense sociale"
+citation = "Augmenter le salaire net en baissant la dépense sociale : une partie des économies sur les retraites, l’assurance chômage et les arrêts maladie sera redistribuée en pouvoir d’achat."
+version = "v1"
+ancre = "travail#propositions-label"
+
+[[mesures]]
+id = "emploi-temps-travail"
+sujet = "emploi-travail"
+titre = "Temps de travail organisé par les entreprises"
+citation = "Laisser les entreprises organiser leur temps de travail."
+version = "v1"
+ancre = "travail#propositions-label"
+
+[[mesures]]
+id = "emploi-chomage-12-mois"
+sujet = "emploi-travail"
+titre = "Indemnisation chômage limitée à 12 mois avant 50 ans"
+citation = "Limiter à 12 mois l’indemnisation chômage des moins de 50 ans."
+version = "v1"
+ancre = "travail#propositions-label"
+
+[[mesures]]
+id = "emploi-trois-jours-carence"
+sujet = "emploi-travail"
+titre = "Trois jours de carence dans le privé comme dans le public"
+citation = "Trois jours de carence pour tous, dans le privé comme dans le public."
+version = "v1"
+ancre = "travail#propositions-label"
+
+[[mesures]]
+id = "emploi-apprentissage"
+sujet = "emploi-travail"
+titre = "Développement de l’apprentissage"
+citation = "Développer l’apprentissage."
+version = "v1"
+ancre = "travail#propositions-label"
