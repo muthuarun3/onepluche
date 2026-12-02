@@ -23,8 +23,9 @@
         </ul>
         <p class="categorie-menu" id="menu-programmes">Programmes</p>
         <ul aria-labelledby="menu-programmes">
-          <li><a href="/programmes"{% if chemin == "/programmes" or (chemin.startswith("/programmes/") and chemin != "/programmes/comparer") %} aria-current="page"{% endif %}>Les candidats</a></li>
+          <li><a href="/programmes"{% if chemin == "/programmes" or (chemin.startswith("/programmes/") and chemin not in ("/programmes/comparer", "/programmes/sondages")) %} aria-current="page"{% endif %}>Les candidats</a></li>
           <li><a href="/programmes/comparer"{% if chemin == "/programmes/comparer" %} aria-current="page"{% endif %}>Comparer les programmes</a></li>
+          <li><a href="/programmes/sondages"{% if chemin == "/programmes/sondages" %} aria-current="page"{% endif %}>Intentions de vote</a></li>
         </ul>
         <ul class="secondaire">
           <li><a href="/sources"{% if chemin == "/sources" %} aria-current="page"{% endif %}>Sources</a></li>

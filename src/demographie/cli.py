@@ -8,7 +8,7 @@ from pathlib import Path
 from demographie import alertes, config, db, migrations
 from demographie.catalogue.references import REFERENCES_INSEE
 from demographie.donnees import series
-from demographie.imports import pipeline, veille_programmes
+from demographie.imports import pipeline, sondages, veille_programmes
 from demographie.imports.connecteurs import CONNECTEURS
 from demographie.imports.modele import Fichier
 
@@ -140,8 +140,16 @@ def _verifier(_args: argparse.Namespace) -> int:
 
 def _veiller(args: argparse.Namespace) -> int:
     """Relève les programmes suivis ; alerte (battement en échec) si un texte a changé ou
-    n'a pas pu être téléchargé, pour qu'une fiche soit mise à jour par PR."""
+    n'a pas pu être téléchargé, pour qu'une fiche soit mise à jour par PR. Avec « sondages » :
+    relève les intentions de vote (code de sortie 1 si le relevé échoue)."""
     configuration = config.charger()
+    if args.quoi == "sondages":
+        with db.connexion("import") as conn:
+            releve = sondages.relever(
+                conn, args.election, configuration.donnees_brutes / "sondages"
+            )
+        print(releve.ligne(), flush=True)
+        return 1 if releve.en_erreur else 0
     alertes.signaler(configuration.ping_programmes, "debut")
     dossier = configuration.programmes / args.election
     with db.connexion("import") as conn:
@@ -181,8 +189,10 @@ def main(argv: list[str] | None = None) -> int:
     sous.add_parser(
         "verifier", help="comparer les chiffres servis aux valeurs publiées par l'INSEE"
     ).set_defaults(action=_verifier)
-    vei = sous.add_parser("veiller", help="relever les programmes présidentiels suivis")
-    vei.add_argument("quoi", choices=["programmes"])
+    vei = sous.add_parser(
+        "veiller", help="relever les programmes présidentiels suivis, ou les intentions de vote"
+    )
+    vei.add_argument("quoi", choices=["programmes", "sondages"])
     vei.add_argument("--election", default="2027", help="dossier programmes/<élection>")
     vei.set_defaults(action=_veiller)
     args = parseur.parse_args(argv)

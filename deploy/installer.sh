@@ -122,6 +122,7 @@ systemctl restart demographie-web.service
 systemctl enable --now demographie-sauvegarde.timer demographie-restauration.timer
 systemctl enable --now demographie-import.timer
 systemctl enable --now demographie-veille-programmes.timer
+systemctl enable --now demographie-sondages.timer
 systemctl reload caddy
 
 echo "== Premier import des estimations INSEE (environ une minute)"

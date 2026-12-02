@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block titre %}Les intentions de vote · On épluche{% endblock %}
+{% block contenu %}
+<h1>Les intentions de vote au premier tour</h1>
+{% if donnees.reserve %}
+<p class="intro">La loi du 19 juillet 1977 interdit de publier des sondages la veille et le jour
+  du scrutin. Les électeurs de plusieurs collectivités d'outre-mer votant le samedi, cette page
+  est fermée du vendredi au dimanche de chaque tour ({{ tours[0]|date_fr }} et
+  {{ tours[1]|date_fr }}).</p>
+{% elif not graphiques %}
+<p class="intro">Aucun sondage n'est encore relevé.</p>
+{% else %}
+<p class="intro">{{ election.libelle }}, premier tour le {{ election.premier_tour|date_fr }}.
+  Chaque point est la mesure d'un sondage pour une hypothèse de candidature ; la ligne est la
+  médiane des mesures des 45 jours précédents. Les personnes testées sont présentées par ordre
+  alphabétique ; ne figurent que celles qui ont au moins 3 mesures dans les 45 jours précédant
+  le {{ donnees.fin|date_fr }}, dernier jour de terrain relevé.</p>
+<p class="avertissement">Un sondage n'est pas une prévision : il mesure des intentions à un
+  moment donné, avec une marge d'erreur de plusieurs points, et les hypothèses de candidature
+  varient d'une enquête à l'autre. Chaque sondage a une notice déposée à la Commission des
+  sondages : un clic sur un point l'ouvre.</p>
+
+<ul class="sondages">
+  {% for g in graphiques %}{% set p = g.personne %}{% set a = p.actuelle %}
+  <li id="{{ p.id }}">
+    <h2>{% if g.fiche %}<a href="/programmes/{{ g.fiche }}">{{ p.nom }}</a>{% else %}{{ p.nom }}{% endif %}</h2>
+    <div class="sondage" role="img" aria-label="Intentions de vote pour {{ p.nom }}, chaque sondage et leur médiane sur 45 jours"
+         data-sondage='{{ g.graphique|tojson }}'></div>
+    <p>Médiane : <strong>{{ a.mediane|pourcentage }}</strong> · {{ a.mesures }} mesures,
+      {{ a.instituts }} institut{{ "s" if a.instituts > 1 }} · de {{ a.plus_bas|pourcentage }}
+      à {{ a.plus_haut|pourcentage }}</p>
+  </li>
+  {% endfor %}
+</ul>
+<div hidden id="mesures-sondages" data-mesures='{{ donnees.mesures|tojson }}'></div>
+
+<h2 class="titre-partie">Les derniers sondages relevés</h2>
+<div class="tableau-defilant">
+<table class="comparaison sondages-liste">
+  <thead><tr><th scope="col">Institut et commanditaire</th><th scope="col">Terrain</th>
+    <th scope="col">Échantillon</th><th scope="col">Marge d'erreur</th><th scope="col">Notice</th></tr></thead>
+  <tbody>
+    {% for e in derniers %}
+    <tr>
+      <th scope="row">{{ e.institut }} pour {{ e.commanditaire }}</th>
+      <td>du {{ e.terrain_debut|date_fr }} au {{ e.terrain_fin|date_fr }}{% if e.hypotheses > 1 %} ({{ e.hypotheses }} hypothèses){% endif %}</td>
+      <td>{{ "{:,}".format(e.echantillon).replace(",", " ") }} personnes</td>
+      <td>{{ e.marge_erreur or "non indiquée dans le relevé" }}</td>
+      <td><a href="{{ e.notice }}" rel="noopener">notice</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+<p class="source">Source : relevé des sondages publiés de
+  <a href="https://www.data.gouv.fr/datasets/sondages-presidentielle-2027-mediane-des-intentions-de-vote-au-premier-tour-par-candidat-tendance-et-historique-swipe-your-president" rel="noopener">Swipe Your President sur data.gouv.fr</a>
+  (Licence Ouverte 2.0), notices de la <a href="https://www.commission-des-sondages.fr/" rel="noopener">Commission des sondages</a>.
+  {% if donnees.releve and donnees.releve.dernier_succes %}Dernier relevé le {{ donnees.releve.dernier_succes.date()|date_fr }}.{% endif %}
+  Médianes calculées par On épluche, qui ne commande ni ne réalise aucun sondage.</p>
+{% endblock %}
+{% block scripts %}
+{% if graphiques %}
+<script src="/static/echarts.min.js"></script>
+<script src="/static/sondages.js"></script>
+{% endif %}
+{% endblock %}

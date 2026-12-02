@@ -108,7 +108,10 @@ fichier rejeté peut l'être après correction du connecteur. `demo veiller prog
 les programmes présidentiels listés dans `programmes/2027/suivis.toml` (empreinte, copie dans
 `$DEMO_DONNEES_BRUTES/programmes`, alerte par `DEMO_PING_PROGRAMMES` si un texte change) ;
 elle ne modifie jamais une fiche. Un programme publié en pages web est suivi page par page,
-sur son texte lisible (le code de la page, qui change à chaque visite, est ignoré). Les révisions de l'INSEE
+sur son texte lisible (le code de la page, qui change à chaque visite, est ignoré).
+`demo veiller sondages` relève chaque vendredi les intentions de vote publiées sur data.gouv.fr
+(copie dans `$DEMO_DONNEES_BRUTES/sondages`) ; un fichier incomplet ou incohérent est refusé et
+les données précédentes restent. Les révisions de l'INSEE
 remplacent les valeurs précédentes. `demo verifier` compare les chiffres servis aux
 valeurs du 1er janvier 2026 publiées par l'INSEE (France, Paris, Creuse, Nord, Mayotte) :
 après la révision annuelle de janvier, un écart sur ces valeurs provisoires est normal.

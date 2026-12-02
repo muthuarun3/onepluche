@@ -22,6 +22,19 @@
 </details>
 {% endif %}
 
+{% if sondage %}{% set a = sondage.personne.actuelle %}
+<section class="bloc sondage-fiche" aria-labelledby="titre-sondage">
+  <h2 id="titre-sondage" class="etiquette">Intentions de vote au premier tour</h2>
+  <div class="sondage" role="img" aria-label="Intentions de vote pour {{ c.nom_complet }}, chaque sondage et leur médiane sur 45 jours"
+       data-sondage='{{ sondage.graphique|tojson }}' data-mesures='{{ sondage.mesures|tojson }}'></div>
+  <p>Médiane des sondages des 45 jours précédant le {{ sondage.fin|date_fr }} :
+    <strong>{{ a.mediane|pourcentage }}</strong> ({{ a.mesures }} mesures de {{ a.instituts }}
+    institut{{ "s" if a.instituts > 1 }}, de {{ a.plus_bas|pourcentage }} à {{ a.plus_haut|pourcentage }}).
+    Un sondage n'est pas une prévision.
+    <a href="/programmes/sondages#{{ sondage.personne.id }}">Tous les sondages et leurs notices</a></p>
+</section>
+{% endif %}
+
 <nav class="sommaire" aria-label="Sujets">
   <ul>
     {% for g in groupes %}
@@ -55,4 +68,10 @@
 {% endfor %}
 {% endfor %}
 {{ rappel() }}
+{% endblock %}
+{% block scripts %}
+{% if sondage %}
+<script src="/static/echarts.min.js"></script>
+<script src="/static/sondages.js"></script>
+{% endif %}
 {% endblock %}

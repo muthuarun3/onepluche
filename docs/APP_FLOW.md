@@ -60,7 +60,8 @@ Navigateur ──► https://onepluche.duckdns.org
 │   └── /argent-public/menage      Impôts d'un ménage type                          ⬜
 ├── /programmes                    Les programmes des candidats (présidentielle)    🔶
 │   ├── /programmes/{candidat}     Fiche : mesures citées, contexte, coût           🔶
-│   └── /programmes/comparer       Comparaison par sujet (?sujet=retraites…)        🔶
+│   ├── /programmes/comparer       Comparaison par sujet (?sujet=retraites…)        🔶
+│   └── /programmes/sondages       Intentions de vote au premier tour               🔶
 ├── /sources                       État des imports, licences                       ✅
 └── /api/docs                      Documentation de l'API (Swagger)                 ✅
 ```
@@ -202,6 +203,7 @@ se comparent pas à un total national ; l'indice des prix, national, n'y figure 
 | Une carte par candidat (nom, parti, statut, nombre de mesures et de sujets, date de la version), ordre alphabétique puis officiel | `/programmes/{candidat}` |
 | Fiche : sommaire des 12 sujets (« pas de proposition » déduit), une carte par mesure (titre, citation, lien vers la page du texte, « Aujourd'hui », « Coût ») ; mesure retirée barrée avec sa date ; versions précédentes repliées | Lien de page → texte source ; lien d'indicateur → appli de « Données » |
 | Comparer : onglets des 12 sujets, barres d'une seule couleur sur une échelle commune, tableau candidat × mesures (liste sur téléphone) | Titre d'une mesure → sa carte dans la fiche |
+| Intentions de vote `/programmes/sondages` : un petit graphique par personne testée (au moins 3 mesures dans les 45 derniers jours), ordre alphabétique, même échelle, une couleur : un point par sondage et hypothèse, ligne de la médiane sur 45 jours ; médiane, nombre de mesures et d'instituts, plus bas et plus haut ; avertissement « un sondage n'est pas une prévision » ; tableau des 12 derniers sondages (institut, commanditaire, terrain, échantillon, marge d'erreur, notice). Même graphique en haut de la fiche d'un candidat testé. Page fermée du vendredi au dimanche de chaque tour (réserve électorale) | Clic sur un point → notice du sondage ; nom → fiche du candidat |
 
 ### Questions guidées (⬜)
 

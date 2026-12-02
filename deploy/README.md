@@ -88,3 +88,7 @@ par courriel si une tâche échoue ou ne s'exécute plus.
 Veille des programmes présidentiels (`demographie-veille-programmes.timer`, lundi 7 h 15) :
 un troisième contrôle, dont l'URL va dans `DEMO_PING_PROGRAMMES` de `/etc/demographie/env`,
 prévient par courriel quand un programme suivi a changé ou n'a pas pu être relevé.
+
+Intentions de vote (`demographie-sondages.timer`, vendredi 7 h 30) : relevé du fichier publié
+sur data.gouv.fr ; `systemctl status demographie-sondages.service` montre le dernier résultat,
+et la page « Sources » l'affiche aussi.

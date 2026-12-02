@@ -1,0 +1,11 @@
+[Unit]
+Description=Relevé hebdomadaire des intentions de vote
+
+[Timer]
+# Le relevé publié sur data.gouv.fr est mis à jour un jeudi sur deux.
+OnCalendar=Fri *-*-* 07:30 Europe/Paris
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
